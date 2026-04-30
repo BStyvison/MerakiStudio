@@ -1,0 +1,258 @@
+- generic [ref=e1]:
+  - generic [ref=e11]:
+    - generic [ref=e13]:
+      - link [ref=e443] [cursor=pointer]:
+        - /url: /
+        - img [ref=e444]
+      - generic [ref=e24]:
+        - link [ref=e445] [cursor=pointer]:
+          - /url: /accounts/login/?next=%2Fclayver___%2F&source=desktop_nav
+          - text: Entrar
+        - link [ref=e446] [cursor=pointer]:
+          - /url: /accounts/emailsignup/
+          - text: Cadastre-se
+    - main [ref=e29]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - button [disabled] [ref=e447]:
+            - link [disabled] [ref=e448]:
+              - img [ref=e449]
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - heading [level=2] [ref=e450]: clayver___
+                - img [ref=e451]
+              - button [ref=e452] [cursor=pointer]:
+                - img [ref=e453]
+            - generic [ref=e53]: CLAYVER!
+            - list [ref=e55]:
+              - listitem [ref=e56]:
+                - link [ref=e454] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e59]:
+                    - generic [ref=e60]: "83"
+                    - text: posts
+              - listitem [ref=e61]:
+                - link [ref=e455] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e64]:
+                    - generic [ref=e456]: 213 mil
+                    - text: seguidores
+              - listitem [ref=e66]:
+                - link [ref=e457] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e69]:
+                    - generic [ref=e70]: "2.104"
+                    - text: seguindo
+            - generic [ref=e72]:
+              - generic [ref=e74]: Diretor de criação
+              - generic [ref=e78]: O creator favorito do seu creator favorito 👩🏿‍🎨 📧 clayver@povcreators.com.br
+        - menu [ref=e79]:
+          - list [ref=e83]:
+            - listitem [ref=e84]
+            - listitem [ref=e85]
+            - listitem [ref=e86]:
+              - menuitem [ref=e458] [cursor=pointer]:
+                - link [ref=e459]:
+                  - /url: /stories/highlights/18549414988033441/
+                  - button [disabled] [ref=e460]:
+                    - img [ref=e461]
+                - generic [ref=e96]: DISCORD
+            - listitem [ref=e97]:
+              - menuitem [ref=e462] [cursor=pointer]:
+                - link [ref=e463]:
+                  - /url: /stories/highlights/18052720640587120/
+                  - button [disabled] [ref=e464]:
+                    - img [ref=e465]
+                - generic [ref=e107]: TRACKS
+            - listitem [ref=e108]:
+              - menuitem [ref=e466] [cursor=pointer]:
+                - link [ref=e467]:
+                  - /url: /stories/highlights/17857727946408538/
+                  - button [disabled] [ref=e468]:
+                    - img [ref=e469]
+                - generic [ref=e118]: Q&A
+            - listitem [ref=e119]:
+              - menuitem [ref=e470] [cursor=pointer]:
+                - link [ref=e471]:
+                  - /url: /stories/highlights/17918426708962311/
+                  - button [disabled] [ref=e472]:
+                    - img [ref=e473]
+                - generic [ref=e129]: Processo
+            - listitem [ref=e130]:
+              - menuitem [ref=e474] [cursor=pointer]:
+                - link [ref=e475]:
+                  - /url: /stories/highlights/18001085657120037/
+                  - button [disabled] [ref=e476]:
+                    - img [ref=e477]
+                - generic [ref=e140]: Escritório
+        - tablist [ref=e142]:
+          - link [ref=e478] [cursor=pointer]:
+            - /url: /clayver___/
+            - img [ref=e479]
+          - link [ref=e480] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e481]
+          - link [ref=e482] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e483]
+        - article [ref=e168]:
+          - generic [ref=e170]:
+            - generic [ref=e171]:
+              - link [ref=e484] [cursor=pointer]:
+                - /url: /clayver___/reel/DWXKlb1hrGB/
+                - img [ref=e485]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e486] [cursor=pointer]:
+                - /url: /clayver___/reel/DQsMllQjxEN/
+                - img [ref=e487]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e488] [cursor=pointer]:
+                - /url: /clayver___/p/DXpkiktgSRj/
+                - img [ref=e489]
+                - generic:
+                  - generic:
+                    - img
+            - generic [ref=e190]:
+              - link [ref=e490] [cursor=pointer]:
+                - /url: /clayver___/reel/DXhhBTzBVE6/
+                - img [ref=e491]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e492] [cursor=pointer]:
+                - /url: /clayver___/reel/DXfXpvmgZsX/
+                - img [ref=e201]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e493] [cursor=pointer]:
+                - /url: /clayver___/p/DXc3VSHjpIB/
+                - img [ref=e494]
+                - generic:
+                  - generic:
+                    - img
+            - generic [ref=e209]:
+              - link [ref=e495] [cursor=pointer]:
+                - /url: /clayver___/p/DXKIJUXjkf-/
+                - img [ref=e496]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e497] [cursor=pointer]:
+                - /url: /clayver___/reel/DW7RRPGge17/
+                - img [ref=e220]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e498] [cursor=pointer]:
+                - /url: /clayver___/reel/DWkI6PjgS4k/
+                - img [ref=e226]
+                - generic:
+                  - generic:
+                    - img
+            - generic [ref=e228]:
+              - link [ref=e499] [cursor=pointer]:
+                - /url: /clayver___/reel/DWhdwZrhK1o/
+                - img [ref=e500]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e501] [cursor=pointer]:
+                - /url: /clayver___/reel/DWUl2Elhwu2/
+                - img [ref=e502]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e503] [cursor=pointer]:
+                - /url: /clayver___/p/DWPhdRTAdOl/
+                - img [ref=e504]
+                - generic:
+                  - generic:
+                    - img
+          - progressbar [ref=e248]:
+            - img [ref=e505]
+    - contentinfo [ref=e262]:
+      - generic [ref=e263]:
+        - generic [ref=e265]:
+          - link [ref=e506] [cursor=pointer]:
+            - /url: https://about.meta.com/
+            - generic [ref=e268]: Meta
+          - link [ref=e507] [cursor=pointer]:
+            - /url: https://about.instagram.com/
+            - generic [ref=e271]: Sobre
+          - link [ref=e508] [cursor=pointer]:
+            - /url: https://about.instagram.com/blog/
+            - generic [ref=e274]: Blog
+          - link [ref=e509] [cursor=pointer]:
+            - /url: https://about.instagram.com/about-us/careers
+            - generic [ref=e277]: Carreiras
+          - link [ref=e510] [cursor=pointer]:
+            - /url: https://help.instagram.com/
+            - generic [ref=e280]: Ajuda
+          - link [ref=e511] [cursor=pointer]:
+            - /url: https://developers.facebook.com/docs/instagram
+            - generic [ref=e283]: API
+          - link [ref=e512] [cursor=pointer]:
+            - /url: /legal/privacy/
+            - generic [ref=e286]: Privacidade
+          - link [ref=e513] [cursor=pointer]:
+            - /url: /legal/terms/
+            - generic [ref=e289]: Termos
+          - link [ref=e514] [cursor=pointer]:
+            - /url: /explore/locations/
+            - generic [ref=e292]: Localizações
+          - link [ref=e515] [cursor=pointer]:
+            - /url: /popular/
+            - generic [ref=e295]: Popular
+          - link [ref=e516] [cursor=pointer]:
+            - /url: /web/lite/
+            - generic [ref=e298]: Instagram Lite
+          - link [ref=e517] [cursor=pointer]:
+            - /url: https://www.meta.ai/?utm_source=foa_web_footer
+            - generic [ref=e301]: Meta AI
+          - link [ref=e518] [cursor=pointer]:
+            - /url: https://www.threads.com/
+            - generic [ref=e304]: Threads
+          - link [ref=e519] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/instagram/261704639352628
+            - generic [ref=e307]: Upload de contatos e não usuários
+          - link [ref=e520] [cursor=pointer]:
+            - /url: /accounts/meta_verified/?entrypoint=web_footer
+            - generic [ref=e310]: Meta Verified
+        - generic [ref=e311]:
+          - generic [ref=e312] [cursor=pointer]:
+            - generic [ref=e313]:
+              - generic [ref=e314]: Português (Brasil)
+              - img [ref=e521]
+            - combobox [ref=e522]
+          - generic [ref=e321]: © 2026 Instagram from Meta
+  - dialog [ref=e534]:
+    - generic [ref=e535]:
+      - button "Fechar" [active] [ref=e537] [cursor=pointer]:
+        - img "Fechar" [ref=e539]
+      - generic [ref=e543]:
+        - generic [ref=e544]:
+          - link "Foto do perfil de clayver___" [ref=e546] [cursor=pointer]:
+            - img "Foto do perfil de clayver___" [ref=e547]
+          - generic [ref=e549]:
+            - generic [ref=e550]: Ver este post
+            - generic [ref=e552]:
+              - text: Entre ou cadastre-se para ver o post de
+              - strong [ref=e553]: clayver___
+              - text: .
+            - generic [ref=e555]:
+              - text: Ao continuar, você concorda com os
+              - link "Termos de Uso" [ref=e556] [cursor=pointer]:
+                - /url: https://help.instagram.com/581066165581870/?locale=pt_BR
+              - text: e a
+              - link "Política de Privacidade" [ref=e557] [cursor=pointer]:
+                - /url: https://privacycenter.instagram.com/policy/
+              - text: do Instagram.
+        - generic [ref=e558]:
+          - button "Cadastre-se" [ref=e561] [cursor=pointer]
+          - button "Entrar" [ref=e564] [cursor=pointer]

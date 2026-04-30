@@ -1,0 +1,37 @@
+name: "Produção Mensal de Conteúdo"
+code: "producao-mensal-clientes"
+description: "Pipeline multi-cliente de produção de conteúdo mensal para Instagram — planejamento editorial completo com quantidades definidas pelo usuário, produção em lote de 5 formatos, design condicional e revisão."
+version: "1.0.0"
+
+skills:
+  - web_search
+  - web_fetch
+  - template-designer
+  - image-creator
+
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/output-examples.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/tone-of-voice.md
+
+clients: clients/
+
+memory:
+  - _memory/memories.md
+  - _memory/runs.md
+
+pipeline: pipeline/pipeline.yaml
+
+agents:
+  - ./agents/pedro-pesquisa.agent.md
+  - ./agents/eduardo-estrategia.agent.md
+  - ./agents/fabio-feed.agent.md
+  - ./agents/carlos-carrossel.agent.md
+  - ./agents/sofia-stories.agent.md
+  - ./agents/andre-anuncio.agent.md
+  - ./agents/victor-video.agent.md
+  - ./agents/diana-design.agent.md
+  - ./agents/renata-revisao.agent.md

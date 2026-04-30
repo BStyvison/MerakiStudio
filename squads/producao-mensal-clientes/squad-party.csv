@@ -1,0 +1,10 @@
+id,name,title,icon,execution,path
+pedro-pesquisa,Pedro Pesquisa,Pesquisador de Tendências e Referências,🔍,subagent,./agents/pedro-pesquisa.agent.md
+eduardo-estrategia,Eduardo Estratégia,Planejador de Conteúdo Mensal,📅,inline,./agents/eduardo-estrategia.agent.md
+fabio-feed,Fabio Feed,Criador de Posts Estáticos para Feed,🖼️,subagent,./agents/fabio-feed.agent.md
+carlos-carrossel,Carlos Carrossel,Criador de Carrosséis Educativos,📱,subagent,./agents/carlos-carrossel.agent.md
+sofia-stories,Sofia Stories,Criadora de Sequências de Stories,📸,subagent,./agents/sofia-stories.agent.md
+andre-anuncio,André Anúncio,Criador de Criativos para Tráfego Pago,📣,subagent,./agents/andre-anuncio.agent.md
+victor-video,Victor Video,Roteirista de Vídeos e Reels,🎬,subagent,./agents/victor-video.agent.md
+diana-design,Diana Design,Designer Visual de Conteúdo,🎨,subagent,./agents/diana-design.agent.md
+renata-revisao,Renata Revisão,Revisora e Controladora de Qualidade,⭐,inline,./agents/renata-revisao.agent.md

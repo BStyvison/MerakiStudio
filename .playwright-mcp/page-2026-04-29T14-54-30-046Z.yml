@@ -1,0 +1,592 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e19]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e26] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fp%2FDXr9tXJkXZM%2F&source=desktop_nav
+      - link "Cadastre-se" [ref=e28] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - dialog [ref=e34]:
+      - generic [ref=e35]:
+        - button "Fechar" [ref=e37] [cursor=pointer]:
+          - img "Fechar" [ref=e39]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - link "Foto do perfil de jeanoliveirasm" [ref=e46] [cursor=pointer]:
+              - img "Foto do perfil de jeanoliveirasm" [ref=e47]
+            - generic [ref=e49]:
+              - generic [ref=e50]: Não perca nenhum post de jeanoliveirasm
+              - generic [ref=e52]: Cadastre-se no Instagram para ficar por dentro das novidades.
+              - generic [ref=e54]:
+                - text: Ao continuar, você concorda com os
+                - link "Termos de Uso" [ref=e55] [cursor=pointer]:
+                  - /url: https://help.instagram.com/581066165581870/?locale=pt_BR
+                - text: e a
+                - link "Política de Privacidade" [ref=e56] [cursor=pointer]:
+                  - /url: https://privacycenter.instagram.com/policy/
+                - text: do Instagram.
+          - generic [ref=e57]:
+            - link "Cadastre-se" [ref=e60] [cursor=pointer]:
+              - /url: /accounts/emailsignup/
+            - link "Entrar" [ref=e63] [cursor=pointer]:
+              - /url: /accounts/login/?source=desktop_dynamic_landing_dialog
+    - generic [ref=e64]:
+      - generic [ref=e66]:
+        - button [ref=e71]:
+          - generic [ref=e78]:
+            - list [ref=e80]:
+              - listitem [ref=e81]
+              - listitem [ref=e82]:
+                - img [ref=e89]
+              - listitem [ref=e91]:
+                - group [ref=e103]:
+                  - button [ref=e105] [cursor=pointer]:
+                    - img [ref=e107]
+            - button [ref=e109] [cursor=pointer]
+        - generic [ref=e112]:
+          - generic [ref=e114]:
+            - button "Foto do perfil de jeanoliveirasm" [disabled] [ref=e116]:
+              - link "Foto do perfil de jeanoliveirasm" [disabled] [ref=e118] [cursor=pointer]:
+                - img "Foto do perfil de jeanoliveirasm" [ref=e119]
+            - generic [ref=e121]:
+              - generic [ref=e122]:
+                - generic [ref=e124]:
+                  - link "jeanoliveirasm" [ref=e126] [cursor=pointer]:
+                    - /url: /jeanoliveirasm/
+                    - generic [ref=e129]: jeanoliveirasm
+                  - img "Verificado" [ref=e131]
+                - generic [ref=e133]:
+                  - generic [ref=e135]: •
+                  - button "Seguir" [ref=e136] [cursor=pointer]
+              - link "São Paulo" [ref=e140] [cursor=pointer]:
+                - /url: /explore/locations/112047398814697/sao-paulo/
+            - button "Mais opções" [ref=e143] [cursor=pointer]:
+              - img "Mais opções" [ref=e146]
+          - separator [ref=e150]
+          - generic [ref=e152]:
+            - generic [ref=e154]:
+              - link "Foto do perfil de jeanoliveirasm" [ref=e156] [cursor=pointer]:
+                - /url: /jeanoliveirasm/
+                - img "Foto do perfil de jeanoliveirasm" [ref=e157]
+              - generic [ref=e161]:
+                - generic [ref=e162]:
+                  - link "jeanoliveirasm Verificado" [ref=e163] [cursor=pointer]:
+                    - /url: /jeanoliveirasm/
+                    - generic [ref=e165]:
+                      - generic [ref=e166]: jeanoliveirasm
+                      - img "Verificado" [ref=e168]
+                  - time [ref=e171]: 19 h
+                - generic [ref=e172]:
+                  - text: Esse é o passo a passo para criar reels testes ⭐️🧠📱
+                  - link "#socialmedia" [ref=e173] [cursor=pointer]:
+                    - /url: /explore/tags/socialmedia/
+                  - link "#reelsteste" [ref=e174] [cursor=pointer]:
+                    - /url: /explore/tags/reelsteste/
+            - button "Carregar mais comentários" [ref=e176] [cursor=pointer]:
+              - img "Carregar mais comentários" [ref=e178]
+            - generic [ref=e180]:
+              - generic [ref=e183]:
+                - link "Foto do perfil de antoniorafaeu.mkt" [ref=e186] [cursor=pointer]:
+                  - /url: /antoniorafaeu.mkt/
+                  - img "Foto do perfil de antoniorafaeu.mkt" [ref=e187]
+                - generic [ref=e189]:
+                  - generic [ref=e191]:
+                    - generic [ref=e192]:
+                      - link "antoniorafaeu.mkt" [ref=e194] [cursor=pointer]:
+                        - /url: /antoniorafaeu.mkt/
+                        - generic [ref=e197]: antoniorafaeu.mkt
+                      - link "6 min" [ref=e199] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18438456964138992/
+                        - time [ref=e200]: 6 min
+                    - generic [ref=e202]: Das vezes que testei o reel teste flopou muito, coisa de 50~100 views. Entendi que o gancho dos videos teste precisam ser ainda melhores. Acha interessante repostar reels que ja estão no feed como versão teste?
+                  - generic [ref=e203]:
+                    - button "Curtir" [ref=e204] [cursor=pointer]:
+                      - generic [ref=e205]: Curtir
+                    - button "Responder" [ref=e206] [cursor=pointer]:
+                      - generic [ref=e208]: Responder
+              - generic [ref=e211]:
+                - link "Foto do perfil de ale.peetrina" [ref=e214] [cursor=pointer]:
+                  - /url: /ale.peetrina/
+                  - img "Foto do perfil de ale.peetrina" [ref=e215]
+                - generic [ref=e217]:
+                  - generic [ref=e219]:
+                    - generic [ref=e220]:
+                      - link "ale.peetrina" [ref=e222] [cursor=pointer]:
+                        - /url: /ale.peetrina/
+                        - generic [ref=e225]: ale.peetrina
+                      - link "9 min" [ref=e227] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/17892816921329599/
+                        - time [ref=e228]: 9 min
+                    - generic [ref=e230]: Ref das ref ❤️
+                  - generic [ref=e231]:
+                    - button "Curtir" [ref=e232] [cursor=pointer]:
+                      - generic [ref=e233]: Curtir
+                    - button "Responder" [ref=e234] [cursor=pointer]:
+                      - generic [ref=e236]: Responder
+              - generic [ref=e239]:
+                - link "Foto do perfil de revestindoacasa" [ref=e242] [cursor=pointer]:
+                  - /url: /revestindoacasa/
+                  - img "Foto do perfil de revestindoacasa" [ref=e243]
+                - generic [ref=e245]:
+                  - generic [ref=e247]:
+                    - generic [ref=e248]:
+                      - link "revestindoacasa Verificado" [ref=e250] [cursor=pointer]:
+                        - /url: /revestindoacasa/
+                        - generic [ref=e252]:
+                          - generic [ref=e253]: revestindoacasa
+                          - img "Verificado" [ref=e255]
+                      - link "3 h" [ref=e258] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/17871711522605938/
+                        - time [ref=e259]: 3 h
+                    - generic [ref=e261]: Ameiii
+                  - generic [ref=e262]:
+                    - button "Curtir" [ref=e263] [cursor=pointer]:
+                      - generic [ref=e264]: Curtir
+                    - button "Responder" [ref=e265] [cursor=pointer]:
+                      - generic [ref=e267]: Responder
+              - generic [ref=e270]:
+                - link "Foto do perfil de ayusouza_" [ref=e273] [cursor=pointer]:
+                  - /url: /ayusouza_/
+                  - img "Foto do perfil de ayusouza_" [ref=e274]
+                - generic [ref=e276]:
+                  - generic [ref=e278]:
+                    - generic [ref=e279]:
+                      - link "ayusouza_" [ref=e281] [cursor=pointer]:
+                        - /url: /ayusouza_/
+                        - generic [ref=e284]: ayusouza_
+                      - link "10 h" [ref=e286] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/17938456017226895/
+                        - time [ref=e287]: 10 h
+                    - generic [ref=e289]: ❤️❤️❤️
+                  - generic [ref=e290]:
+                    - button "Curtir" [ref=e291] [cursor=pointer]:
+                      - generic [ref=e292]: Curtir
+                    - button "Responder" [ref=e293] [cursor=pointer]:
+                      - generic [ref=e295]: Responder
+              - generic [ref=e298]:
+                - link "Foto do perfil de fadadosnosmagicos" [ref=e301] [cursor=pointer]:
+                  - /url: /fadadosnosmagicos/
+                  - img "Foto do perfil de fadadosnosmagicos" [ref=e302]
+                - generic [ref=e304]:
+                  - generic [ref=e306]:
+                    - generic [ref=e307]:
+                      - link "fadadosnosmagicos" [ref=e309] [cursor=pointer]:
+                        - /url: /fadadosnosmagicos/
+                        - generic [ref=e312]: fadadosnosmagicos
+                      - link "11 h" [ref=e314] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18263590753288048/
+                        - time [ref=e315]: 11 h
+                    - generic [ref=e317]: Gente inteligente é tudo
+                  - generic [ref=e318]:
+                    - button "Curtir" [ref=e319] [cursor=pointer]:
+                      - generic [ref=e320]: Curtir
+                    - button "Responder" [ref=e321] [cursor=pointer]:
+                      - generic [ref=e323]: Responder
+              - generic [ref=e326]:
+                - link "Foto do perfil de teacherandrya" [ref=e329] [cursor=pointer]:
+                  - /url: /teacherandrya/
+                  - img "Foto do perfil de teacherandrya" [ref=e330]
+                - generic [ref=e332]:
+                  - generic [ref=e334]:
+                    - generic [ref=e335]:
+                      - link "teacherandrya" [ref=e337] [cursor=pointer]:
+                        - /url: /teacherandrya/
+                        - generic [ref=e340]: teacherandrya
+                      - link "12 h" [ref=e342] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/17883253890398822/
+                        - time [ref=e343]: 12 h
+                    - generic [ref=e345]: Ameeei o modelo de conteúdo! Sempre criativo ❤️
+                  - generic [ref=e346]:
+                    - button "Curtir" [ref=e347] [cursor=pointer]:
+                      - generic [ref=e348]: Curtir
+                    - button "Responder" [ref=e349] [cursor=pointer]:
+                      - generic [ref=e351]: Responder
+              - generic [ref=e354]:
+                - link "Foto do perfil de yurantinta" [ref=e357] [cursor=pointer]:
+                  - /url: /yurantinta/
+                  - img "Foto do perfil de yurantinta" [ref=e358]
+                - generic [ref=e360]:
+                  - generic [ref=e362]:
+                    - generic [ref=e363]:
+                      - link "yurantinta Verificado" [ref=e365] [cursor=pointer]:
+                        - /url: /yurantinta/
+                        - generic [ref=e367]:
+                          - generic [ref=e368]: yurantinta
+                          - img "Verificado" [ref=e370]
+                      - link "13 h" [ref=e373] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18075422117230673/
+                        - time [ref=e374]: 13 h
+                    - generic [ref=e376]: O que eu uso no normal uso no teste! E muitas vezes da boa! Quando engaja em um engaja no outro. Mas é isso com o algoritmo tem dias que é noite hahah, não tem como controlar ele, mas uma boa estratégia sempre salva.
+                  - generic [ref=e377]:
+                    - button "1 curtida" [ref=e378] [cursor=pointer]:
+                      - generic [ref=e380]: 1 curtida
+                    - button "Responder" [ref=e381] [cursor=pointer]:
+                      - generic [ref=e383]: Responder
+              - generic [ref=e386]:
+                - link "Foto do perfil de keziazaira" [ref=e389] [cursor=pointer]:
+                  - /url: /keziazaira/
+                  - img "Foto do perfil de keziazaira" [ref=e390]
+                - generic [ref=e392]:
+                  - generic [ref=e394]:
+                    - generic [ref=e395]:
+                      - link "keziazaira Verificado" [ref=e397] [cursor=pointer]:
+                        - /url: /keziazaira/
+                        - generic [ref=e399]:
+                          - generic [ref=e400]: keziazaira
+                          - img "Verificado" [ref=e402]
+                      - link "13 h" [ref=e405] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18064157906695882/
+                        - time [ref=e406]: 13 h
+                    - generic [ref=e408]: Eu ganhei + de 10mil seguidores só o reel de teste. Amooo!
+                  - generic [ref=e409]:
+                    - button "1 curtida" [ref=e410] [cursor=pointer]:
+                      - generic [ref=e412]: 1 curtida
+                    - button "Responder" [ref=e413] [cursor=pointer]:
+                      - generic [ref=e415]: Responder
+              - generic [ref=e418]:
+                - link "Foto do perfil de alilobanks" [ref=e421] [cursor=pointer]:
+                  - /url: /alilobanks/
+                  - img "Foto do perfil de alilobanks" [ref=e422]
+                - generic [ref=e424]:
+                  - generic [ref=e426]:
+                    - generic [ref=e427]:
+                      - link "alilobanks Verificado" [ref=e429] [cursor=pointer]:
+                        - /url: /alilobanks/
+                        - generic [ref=e431]:
+                          - generic [ref=e432]: alilobanks
+                          - img "Verificado" [ref=e434]
+                      - link "14 h" [ref=e437] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18166723492423012/
+                        - time [ref=e438]: 14 h
+                    - generic [ref=e440]: Amo seus conteúdos, sempre aprendo tanto
+                  - generic [ref=e441]:
+                    - button "2 curtidas" [ref=e442] [cursor=pointer]:
+                      - generic [ref=e444]: 2 curtidas
+                    - button "Responder" [ref=e445] [cursor=pointer]:
+                      - generic [ref=e447]: Responder
+              - generic [ref=e450]:
+                - link "Foto do perfil de sejaallure_" [ref=e453] [cursor=pointer]:
+                  - /url: /sejaallure_/
+                  - img "Foto do perfil de sejaallure_" [ref=e454]
+                - generic [ref=e456]:
+                  - generic [ref=e458]:
+                    - generic [ref=e459]:
+                      - link "sejaallure_ Verificado" [ref=e461] [cursor=pointer]:
+                        - /url: /sejaallure_/
+                        - generic [ref=e463]:
+                          - generic [ref=e464]: sejaallure_
+                          - img "Verificado" [ref=e466]
+                      - link "14 h" [ref=e469] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/17896202400442285/
+                        - time [ref=e470]: 14 h
+                    - generic [ref=e472]: MAS É UM PAI MESMO NÉ?
+                  - generic [ref=e473]:
+                    - button "1 curtida" [ref=e474] [cursor=pointer]:
+                      - generic [ref=e476]: 1 curtida
+                    - button "Responder" [ref=e477] [cursor=pointer]:
+                      - generic [ref=e479]: Responder
+              - generic [ref=e482]:
+                - link "Foto do perfil de jesssmachad0" [ref=e485] [cursor=pointer]:
+                  - /url: /jesssmachad0/
+                  - img "Foto do perfil de jesssmachad0" [ref=e486]
+                - generic [ref=e488]:
+                  - generic [ref=e490]:
+                    - generic [ref=e491]:
+                      - link "jesssmachad0" [ref=e493] [cursor=pointer]:
+                        - /url: /jesssmachad0/
+                        - generic [ref=e496]: jesssmachad0
+                      - link "14 h" [ref=e498] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18200574205343599/
+                        - time [ref=e499]: 14 h
+                    - generic [ref=e501]: Adoro e indico MUITO
+                  - generic [ref=e502]:
+                    - button "1 curtida" [ref=e503] [cursor=pointer]:
+                      - generic [ref=e505]: 1 curtida
+                    - button "Responder" [ref=e506] [cursor=pointer]:
+                      - generic [ref=e508]: Responder
+              - generic [ref=e511]:
+                - link "Foto do perfil de katiarochanutri" [ref=e514] [cursor=pointer]:
+                  - /url: /katiarochanutri/
+                  - img "Foto do perfil de katiarochanutri" [ref=e515]
+                - generic [ref=e517]:
+                  - generic [ref=e519]:
+                    - generic [ref=e520]:
+                      - link "katiarochanutri Verificado" [ref=e522] [cursor=pointer]:
+                        - /url: /katiarochanutri/
+                        - generic [ref=e524]:
+                          - generic [ref=e525]: katiarochanutri
+                          - img "Verificado" [ref=e527]
+                      - link "15 h" [ref=e530] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/17961547089082235/
+                        - time [ref=e531]: 15 h
+                    - generic [ref=e533]: Ótimas dicas ❤️
+                  - generic [ref=e534]:
+                    - button "1 curtida" [ref=e535] [cursor=pointer]:
+                      - generic [ref=e537]: 1 curtida
+                    - button "Responder" [ref=e538] [cursor=pointer]:
+                      - generic [ref=e540]: Responder
+              - generic [ref=e543]:
+                - link "Foto do perfil de katiarochanutri" [ref=e546] [cursor=pointer]:
+                  - /url: /katiarochanutri/
+                  - img "Foto do perfil de katiarochanutri" [ref=e547]
+                - generic [ref=e549]:
+                  - generic [ref=e551]:
+                    - generic [ref=e552]:
+                      - link "katiarochanutri Verificado" [ref=e554] [cursor=pointer]:
+                        - /url: /katiarochanutri/
+                        - generic [ref=e556]:
+                          - generic [ref=e557]: katiarochanutri
+                          - img "Verificado" [ref=e559]
+                      - link "15 h" [ref=e562] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18229369507309807/
+                        - time [ref=e563]: 15 h
+                    - generic [ref=e565]: Eu uso e o insta diz que está bombando, mas quando vou olhar tem 300 visualizações.😂😂😂😂
+                  - generic [ref=e566]:
+                    - button "1 curtida" [ref=e567] [cursor=pointer]:
+                      - generic [ref=e569]: 1 curtida
+                    - button "Responder" [ref=e570] [cursor=pointer]:
+                      - generic [ref=e572]: Responder
+              - generic [ref=e575]:
+                - link "Foto do perfil de denisbeckman.mkt" [ref=e578] [cursor=pointer]:
+                  - /url: /denisbeckman.mkt/
+                  - img "Foto do perfil de denisbeckman.mkt" [ref=e579]
+                - generic [ref=e581]:
+                  - generic [ref=e583]:
+                    - generic [ref=e584]:
+                      - link "denisbeckman.mkt Verificado" [ref=e586] [cursor=pointer]:
+                        - /url: /denisbeckman.mkt/
+                        - generic [ref=e588]:
+                          - generic [ref=e589]: denisbeckman.mkt
+                          - img "Verificado" [ref=e591]
+                      - link "15 h" [ref=e594] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18103139900291729/
+                        - time [ref=e595]: 15 h
+                    - generic [ref=e597]: Posto teste e normal . Explodir de visualizações e fechei 3 serviços ❤️
+                  - generic [ref=e598]:
+                    - button "Curtir" [ref=e599] [cursor=pointer]:
+                      - generic [ref=e600]: Curtir
+                    - button "Responder" [ref=e601] [cursor=pointer]:
+                      - generic [ref=e603]: Responder
+              - generic [ref=e606]:
+                - link "Foto do perfil de juliafragasocial" [ref=e609] [cursor=pointer]:
+                  - /url: /juliafragasocial/
+                  - img "Foto do perfil de juliafragasocial" [ref=e610]
+                - generic [ref=e612]:
+                  - generic [ref=e614]:
+                    - generic [ref=e615]:
+                      - link "juliafragasocial" [ref=e617] [cursor=pointer]:
+                        - /url: /juliafragasocial/
+                        - generic [ref=e620]: juliafragasocial
+                      - link "16 h" [ref=e622] [cursor=pointer]:
+                        - /url: /p/DXr9tXJkXZM/c/18119643778728325/
+                        - time [ref=e623]: 16 h
+                    - generic [ref=e625]: Eu tenho dó de gastar um video no rells teste 😢
+                  - generic [ref=e626]:
+                    - button "Curtir" [ref=e627] [cursor=pointer]:
+                      - generic [ref=e628]: Curtir
+                    - button "Responder" [ref=e629] [cursor=pointer]:
+                      - generic [ref=e631]: Responder
+              - progressbar [ref=e634]:
+                - img "Carregando..." [ref=e635]
+          - generic [ref=e648]:
+            - generic [ref=e649]:
+              - generic [ref=e650]:
+                - button "Curtir" [ref=e653] [cursor=pointer]:
+                  - img "Curtir" [ref=e656]
+                - button "1,5 mil" [ref=e658] [cursor=pointer]
+                - button "Comentar" [ref=e660] [cursor=pointer]:
+                  - img "Comentar" [ref=e662]
+                - button "71" [ref=e664] [cursor=pointer]
+                - button "Compartilhar" [ref=e665] [cursor=pointer]:
+                  - img "Compartilhar" [ref=e666]
+              - button "Salvar" [ref=e670] [cursor=pointer]:
+                - img "Salvar" [ref=e672]
+            - link "há 19 horas" [ref=e676] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DXr9tXJkXZM/
+              - time [ref=e678]: há 19 horas
+          - generic [ref=e683]:
+            - link "Entrar" [ref=e684] [cursor=pointer]:
+              - /url: /accounts/login/?next=%2Fp%2FDXr9tXJkXZM%2F&source=post_comment_input
+            - text: para curtir ou comentar.
+      - separator [ref=e686]
+      - generic [ref=e687]:
+        - generic [ref=e689]:
+          - text: Mais posts de
+          - link "jeanoliveirasm" [ref=e690] [cursor=pointer]:
+            - /url: /jeanoliveirasm/
+        - generic [ref=e693]:
+          - generic [ref=e694]:
+            - 'link "Nós ouvimos e julgamos: social media que vende pacotes de post 😌 Brincadeiras à parte, mas vender pacote de post pode te prejudicar mais que ajudar. O ajuste no posicionamento vai te fazer entender que social media magnético é aquele que vende estratégias e não posts. Bora mudar isso? #socialmedia #pacotedeposts Carrossel" [ref=e696] [cursor=pointer]':
+              - /url: /jeanoliveirasm/p/DJJ0-9KRkhg/
+              - 'img "Nós ouvimos e julgamos: social media que vende pacotes de post 😌 Brincadeiras à parte, mas vender pacote de post pode te prejudicar mais que ajudar. O ajuste no posicionamento vai te fazer entender que social media magnético é aquele que vende estratégias e não posts. Bora mudar isso? #socialmedia #pacotedeposts" [ref=e699]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - 'link "Chegar nos 10 mil mês sem processo é o mesmo que nada. Você vai trabalhar muito e não vai ter tempo para usufruir do seu trabalho. Crie processos e depois corra atrás dos tão sonhados 10k reais. #socialmedia #processo Carrossel" [ref=e702] [cursor=pointer]':
+              - /url: /jeanoliveirasm/p/DKdJzXORieP/
+              - 'img "Chegar nos 10 mil mês sem processo é o mesmo que nada. Você vai trabalhar muito e não vai ter tempo para usufruir do seu trabalho. Crie processos e depois corra atrás dos tão sonhados 10k reais. #socialmedia #processo" [ref=e705]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - 'link "A falta de processo me fez cobrar barato. Eu achava que meu trabalho era ruim, por isso o preço baixo. Até que eu encontrei o processo. Construir um fluxo de processo me ajudou a ver a real sobre o meu trabalho e isso mudou tudo por aqui. Precificação é saber aquilo que você vai entregar e isso só é possível com o processo. #processo #socialmedia Carrossel" [ref=e708] [cursor=pointer]':
+              - /url: /jeanoliveirasm/p/DLDB4NdRiOS/
+              - 'img "A falta de processo me fez cobrar barato. Eu achava que meu trabalho era ruim, por isso o preço baixo. Até que eu encontrei o processo. Construir um fluxo de processo me ajudou a ver a real sobre o meu trabalho e isso mudou tudo por aqui. Precificação é saber aquilo que você vai entregar e isso só é possível com o processo. #processo #socialmedia" [ref=e711]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e713]:
+            - 'link "estratégia não é matemática exata, é teste! não adianta você buscar receita ou validação em perfil alheio porque cada comunicação é única. qual o seu nível de segurança em relação a sua estratégia, cria?👀 #socialmedia Clipe" [ref=e715] [cursor=pointer]':
+              - /url: /oclubinhu/reel/DXpijOhjiVK/
+              - 'img "estratégia não é matemática exata, é teste! não adianta você buscar receita ou validação em perfil alheio porque cada comunicação é única. qual o seu nível de segurança em relação a sua estratégia, cria?👀 #socialmedia" [ref=e718]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "Pílulas de verdade para iniciar a semana ⭐️ #socialmedia Carrossel" [ref=e721] [cursor=pointer]':
+              - /url: /jeanoliveirasm/p/DXowBQakafl/
+              - 'img "Pílulas de verdade para iniciar a semana ⭐️ #socialmedia" [ref=e724]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - 'link "A pergunta de um milhão de dólares: o que um social media faz? #socialmedia Carrossel" [ref=e727] [cursor=pointer]':
+              - /url: /jeanoliveirasm/p/DXhC8FsEVy0/
+              - 'img "A pergunta de um milhão de dólares: o que um social media faz? #socialmedia" [ref=e730]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e732]:
+            - 'link "Desculpa aí, mas isso aqui tá uma aula de como usar os stories no seu processo de venda ⭐️ #socialmedia #conteudo #story Clipe" [ref=e734] [cursor=pointer]':
+              - /url: /jeanoliveirasm/reel/DXb1iwNker7/
+              - 'img "Desculpa aí, mas isso aqui tá uma aula de como usar os stories no seu processo de venda ⭐️ #socialmedia #conteudo #story" [ref=e737]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "ensaio pro social media mais divo desse brasiiiiiil ⭐️✨ e aí, gostaram do resultado? 😍 #ensaiofotografico #ensaiosocialmedia #fotografia #ensaiocorporativo #ensaioprofissional Clipe" [ref=e740] [cursor=pointer]':
+              - /url: /laislacria/reel/DXP0Da8BJSj/
+              - 'img "ensaio pro social media mais divo desse brasiiiiiil ⭐️✨ e aí, gostaram do resultado? 😍 #ensaiofotografico #ensaiosocialmedia #fotografia #ensaiocorporativo #ensaioprofissional" [ref=e743]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+        - generic [ref=e746]:
+          - link "Ver mais posts" [ref=e748] [cursor=pointer]:
+            - /url: /jeanoliveirasm/
+            - generic [ref=e749]: Ver mais posts
+          - separator [ref=e750]
+  - contentinfo [ref=e751]:
+    - generic [ref=e752]:
+      - generic [ref=e754]:
+        - link "Meta" [ref=e756] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e757]: Meta
+        - link "Sobre" [ref=e759] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e760]: Sobre
+        - link "Blog" [ref=e762] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e763]: Blog
+        - link "Carreiras" [ref=e765] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e766]: Carreiras
+        - link "Ajuda" [ref=e768] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e769]: Ajuda
+        - link "API" [ref=e771] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e772]: API
+        - link "Privacidade" [ref=e774] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e775]: Privacidade
+        - link "Termos" [ref=e777] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e778]: Termos
+        - link "Localizações" [ref=e780] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e781]: Localizações
+        - link "Popular" [ref=e783] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e784]: Popular
+        - link "Instagram Lite" [ref=e786] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e787]: Instagram Lite
+        - link "Meta AI" [ref=e789] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e790]: Meta AI
+        - link "Threads" [ref=e792] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e793]: Threads
+        - link "Upload de contatos e não usuários" [ref=e795] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e796]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e798] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e799]: Meta Verified
+      - generic [ref=e800]:
+        - generic [ref=e801] [cursor=pointer]:
+          - generic [ref=e802]:
+            - generic [ref=e803]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e806]
+          - combobox "Trocar idioma de exibição" [ref=e808]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e810]: © 2026 Instagram from Meta

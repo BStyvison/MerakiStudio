@@ -1,0 +1,93 @@
+name: "Pipeline de Produção Mensal de Conteúdo"
+squad: "producao-mensal-clientes"
+version: "1.0.0"
+
+steps:
+  - step: 1
+    name: "briefing-cliente"
+    file: "pipeline/steps/step-01-briefing-cliente.md"
+    type: checkpoint
+
+  - step: 2
+    name: "pesquisar-tendencias"
+    file: "pipeline/steps/step-02-pesquisar-tendencias.md"
+    agent: pedro-pesquisa
+    execution: subagent
+
+  - step: 3
+    name: "criar-calendario-mensal"
+    file: "pipeline/steps/step-03-criar-calendario-mensal.md"
+    agent: eduardo-estrategia
+    execution: inline
+
+  - step: 4
+    name: "aprovacao-calendario"
+    file: "pipeline/steps/step-04-aprovacao-calendario.md"
+    type: checkpoint
+
+  - step: 5
+    name: "producao-posts-feed"
+    file: "pipeline/steps/step-05-producao-posts-feed.md"
+    agent: fabio-feed
+    execution: subagent
+
+  - step: 6
+    name: "producao-carrosseis"
+    file: "pipeline/steps/step-06-producao-carrosseis.md"
+    agent: carlos-carrossel
+    execution: subagent
+
+  - step: 7
+    name: "producao-stories"
+    file: "pipeline/steps/step-07-producao-stories.md"
+    agent: sofia-stories
+    execution: subagent
+
+  - step: 8
+    name: "producao-anuncios"
+    file: "pipeline/steps/step-08-producao-anuncios.md"
+    agent: andre-anuncio
+    execution: subagent
+
+  - step: 9
+    name: "producao-roteiros-video"
+    file: "pipeline/steps/step-09-producao-roteiros-video.md"
+    agent: victor-video
+    execution: subagent
+
+  - step: 10
+    name: "aprovacao-conteudo"
+    file: "pipeline/steps/step-10-aprovacao-conteudo.md"
+    type: checkpoint
+
+  - step: 11
+    name: "design-visual"
+    file: "pipeline/steps/step-11-design-visual.md"
+    agent: diana-design
+    execution: subagent
+    condition: "cliente_usa_design == true"
+
+  - step: 12
+    name: "aprovacao-design"
+    file: "pipeline/steps/step-12-aprovacao-design.md"
+    type: checkpoint
+    condition: "cliente_usa_design == true"
+
+  - step: 13
+    name: "revisao-final"
+    file: "pipeline/steps/step-13-revisao-final.md"
+    agent: renata-revisao
+    execution: inline
+    on_reject: 5
+
+  - step: 14
+    name: "aprovacao-final"
+    file: "pipeline/steps/step-14-aprovacao-final.md"
+    type: checkpoint
+
+checkpoints:
+  - step-01-briefing-cliente
+  - step-04-aprovacao-calendario
+  - step-10-aprovacao-conteudo
+  - step-12-aprovacao-design
+  - step-14-aprovacao-final

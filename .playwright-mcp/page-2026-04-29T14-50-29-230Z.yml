@@ -1,0 +1,299 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e363] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e364]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e365] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fclayver___%2F&source=desktop_nav
+      - link "Cadastre-se" [ref=e366] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - button "Foto do perfil de clayver___" [disabled] [ref=e367]:
+          - link "Foto do perfil de clayver___" [disabled] [ref=e368]:
+            - img "Foto do perfil de clayver___" [ref=e369]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - heading "clayver___" [level=2] [ref=e370]
+              - img "Verificado" [ref=e371]
+            - button "Opções" [ref=e372] [cursor=pointer]:
+              - img "Opções" [ref=e373]
+          - generic [ref=e53]: CLAYVER!
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "83 posts" [ref=e374] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e59]:
+                  - generic [ref=e60]: "83"
+                  - text: posts
+            - listitem [ref=e61]:
+              - link "213 mil seguidores" [ref=e375] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e64]:
+                  - generic "213.465" [ref=e376]: 213 mil
+                  - text: seguidores
+            - listitem [ref=e66]:
+              - link "2.104 seguindo" [ref=e377] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e69]:
+                  - generic [ref=e70]: "2.104"
+                  - text: seguindo
+          - generic [ref=e72]:
+            - generic [ref=e74]: Diretor de criação
+            - generic [ref=e78]:
+              - text: O creator favorito do seu creator favorito 👩🏿‍🎨
+              - text: 📧 clayver@povcreators.com.br
+      - menu [ref=e79]:
+        - list [ref=e83]:
+          - listitem [ref=e84]
+          - listitem [ref=e85]
+          - listitem [ref=e86]:
+            - menuitem "Ver destaque de DISCORD DISCORD" [ref=e378] [cursor=pointer]:
+              - link "Ver destaque de DISCORD" [ref=e379]:
+                - /url: /stories/highlights/18549414988033441/
+                - button "Foto do perfil de DISCORD" [disabled] [ref=e380]:
+                  - img "Foto do perfil de DISCORD" [ref=e381]
+              - generic [ref=e96]: DISCORD
+          - listitem [ref=e97]:
+            - menuitem "Ver destaque de TRACKS TRACKS" [ref=e382] [cursor=pointer]:
+              - link "Ver destaque de TRACKS" [ref=e383]:
+                - /url: /stories/highlights/18052720640587120/
+                - button "Foto do perfil de TRACKS" [disabled] [ref=e384]:
+                  - img "Foto do perfil de TRACKS" [ref=e385]
+              - generic [ref=e107]: TRACKS
+          - listitem [ref=e108]:
+            - menuitem "Ver destaque de Q&A Q&A" [ref=e386] [cursor=pointer]:
+              - link "Ver destaque de Q&A" [ref=e387]:
+                - /url: /stories/highlights/17857727946408538/
+                - button "Foto do perfil de Q&A" [disabled] [ref=e388]:
+                  - img "Foto do perfil de Q&A" [ref=e389]
+              - generic [ref=e118]: Q&A
+          - listitem [ref=e119]:
+            - menuitem "Ver destaque de Processo Processo" [ref=e390] [cursor=pointer]:
+              - link "Ver destaque de Processo" [ref=e391]:
+                - /url: /stories/highlights/17918426708962311/
+                - button "Foto do perfil de Processo" [disabled] [ref=e392]:
+                  - img "Foto do perfil de Processo" [ref=e393]
+              - generic [ref=e129]: Processo
+          - listitem [ref=e130]:
+            - menuitem "Ver destaque de Escritório Escritório" [ref=e394] [cursor=pointer]:
+              - link "Ver destaque de Escritório" [ref=e395]:
+                - /url: /stories/highlights/18001085657120037/
+                - button "Foto do perfil de Escritório" [disabled] [ref=e396]:
+                  - img "Foto do perfil de Escritório" [ref=e397]
+              - generic [ref=e140]: Escritório
+      - generic [ref=e141]:
+        - tablist [ref=e142]:
+          - link "Posts" [ref=e398] [cursor=pointer]:
+            - /url: /clayver___/
+            - img "Posts" [ref=e399]
+          - link "Reels" [ref=e400] [cursor=pointer]:
+            - /url: "#"
+            - img "Reels" [ref=e401]
+          - link "Marcados" [ref=e402] [cursor=pointer]:
+            - /url: "#"
+            - img "Marcados" [ref=e403]
+        - tabpanel
+      - article [ref=e168]:
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - link "Em um formato especial, convidamos o criativo @clayver___ para falar sobre a paixão e busca pela criação em um ato de existência e autoestima 👓 Ícone de post fixado" [ref=e404] [cursor=pointer]:
+              - /url: /clayver___/reel/DWXKlb1hrGB/
+              - img "Em um formato especial, convidamos o criativo @clayver___ para falar sobre a paixão e busca pela criação em um ato de existência e autoestima 👓" [ref=e405]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Ícone de post fixado"
+            - 'link "Pra quem queria saber quem eu sou, tá aí kk Ib.: @_campstudios Ícone de post fixado" [ref=e406] [cursor=pointer]':
+              - /url: /clayver___/reel/DQsMllQjxEN/
+              - 'img "Pra quem queria saber quem eu sou, tá aí kk Ib.: @_campstudios" [ref=e407]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Ícone de post fixado"
+            - link "Photo by CLAYVER! on April 27, 2026. May be an image of text. Carrossel" [ref=e408] [cursor=pointer]:
+              - /url: /clayver___/p/DXpkiktgSRj/
+              - img "Photo by CLAYVER! on April 27, 2026. May be an image of text." [ref=e409]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e190]:
+            - 'link "Apontar. registrar. seguir. quando o resultado já vem certo, você só continua. #TeamGalaxy #GalaxyAbsurdo #GalaxyA575G #feitocomgalaxy Clipe" [ref=e410] [cursor=pointer]':
+              - /url: /clayver___/reel/DXhhBTzBVE6/
+              - 'img "Apontar. registrar. seguir. quando o resultado já vem certo, você só continua. #TeamGalaxy #GalaxyAbsurdo #GalaxyA575G #feitocomgalaxy" [ref=e411]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e412] [cursor=pointer]:
+              - /url: /clayver___/reel/DXfXpvmgZsX/
+              - img [ref=e201]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Photo by CLAYVER! on April 22, 2026. May be a graphic of eyewear, poster and text. Carrossel" [ref=e413] [cursor=pointer]:
+              - /url: /clayver___/p/DXc3VSHjpIB/
+              - img "Photo by CLAYVER! on April 22, 2026. May be a graphic of eyewear, poster and text." [ref=e414]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e209]:
+            - link "Photo by CLAYVER! on April 15, 2026. May be pop art of text. Carrossel" [ref=e415] [cursor=pointer]:
+              - /url: /clayver___/p/DXKIJUXjkf-/
+              - img "Photo by CLAYVER! on April 15, 2026. May be pop art of text." [ref=e416]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "Clipe" [ref=e417] [cursor=pointer]:
+              - /url: /clayver___/reel/DW7RRPGge17/
+              - img [ref=e220]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e418] [cursor=pointer]:
+              - /url: /clayver___/reel/DWkI6PjgS4k/
+              - img [ref=e226]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e228]:
+            - 'link "Quando você está no meio de um projeto, qualquer desajuste quebra o ritmo. Por isso que eu mantenho a qualidade do meu setup em alto nível com a @logitech_br Equipamentos que acompanham o meu nível de excelência! #PUBLI #MXSeriesLogitech Clipe" [ref=e419] [cursor=pointer]':
+              - /url: /clayver___/reel/DWhdwZrhK1o/
+              - 'img "Quando você está no meio de um projeto, qualquer desajuste quebra o ritmo. Por isso que eu mantenho a qualidade do meu setup em alto nível com a @logitech_br Equipamentos que acompanham o meu nível de excelência! #PUBLI #MXSeriesLogitech" [ref=e420]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "O trabalho mudou. E a forma de trabalhar também. A @hpbrasil acompanha essa transformação de perto e mostra que entender esse movimento é essencial para construir um futuro mais equilibrado, mais humano e mais possível. Porque, no fim, inovar também é acompanhar o ritmo da vida real. 💙 Acesse a pesquisa completa: https://tinyurl.com/HP-WRI-BR #publi Clipe" [ref=e421] [cursor=pointer]':
+              - /url: /clayver___/reel/DWUl2Elhwu2/
+              - 'img "O trabalho mudou. E a forma de trabalhar também. A @hpbrasil acompanha essa transformação de perto e mostra que entender esse movimento é essencial para construir um futuro mais equilibrado, mais humano e mais possível. Porque, no fim, inovar também é acompanhar o ritmo da vida real. 💙 Acesse a pesquisa completa: https://tinyurl.com/HP-WRI-BR #publi" [ref=e422]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Foram 3 dias de Lolla Palooza e a experiência foi incrivel! Como eu venho falando, deixei pra viver mais no off e esses são os unicos registros que temos. Não vou dizer quem foi meu artista favorito. Alguém tem um palpite? Carrossel" [ref=e423] [cursor=pointer]:
+              - /url: /clayver___/p/DWPhdRTAdOl/
+              - img "Foram 3 dias de Lolla Palooza e a experiência foi incrivel! Como eu venho falando, deixei pra viver mais no off e esses são os unicos registros que temos. Não vou dizer quem foi meu artista favorito. Alguém tem um palpite?" [ref=e424]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+        - progressbar [ref=e248]:
+          - img "Carregando..." [ref=e425]
+  - contentinfo [ref=e262]:
+    - generic [ref=e263]:
+      - generic [ref=e265]:
+        - link "Meta" [ref=e426] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e268]: Meta
+        - link "Sobre" [ref=e427] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e271]: Sobre
+        - link "Blog" [ref=e428] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e274]: Blog
+        - link "Carreiras" [ref=e429] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e277]: Carreiras
+        - link "Ajuda" [ref=e430] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e280]: Ajuda
+        - link "API" [ref=e431] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e283]: API
+        - link "Privacidade" [ref=e432] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e286]: Privacidade
+        - link "Termos" [ref=e433] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e289]: Termos
+        - link "Localizações" [ref=e434] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e292]: Localizações
+        - link "Popular" [ref=e435] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e295]: Popular
+        - link "Instagram Lite" [ref=e436] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e298]: Instagram Lite
+        - link "Meta AI" [ref=e437] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e301]: Meta AI
+        - link "Threads" [ref=e438] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e304]: Threads
+        - link "Upload de contatos e não usuários" [ref=e439] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e307]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e440] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e310]: Meta Verified
+      - generic [ref=e311]:
+        - generic [ref=e312] [cursor=pointer]:
+          - generic [ref=e313]:
+            - generic [ref=e314]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e441]
+          - combobox "Trocar idioma de exibição" [ref=e442]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e321]: © 2026 Instagram from Meta

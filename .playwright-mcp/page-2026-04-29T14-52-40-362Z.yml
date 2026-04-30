@@ -1,0 +1,572 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e19]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e26] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fp%2FDXc3VSHjpIB%2F&source=desktop_nav
+      - link "Cadastre-se" [ref=e28] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - dialog [ref=e34]:
+      - generic [ref=e35]:
+        - button "Fechar" [ref=e37] [cursor=pointer]:
+          - img "Fechar" [ref=e39]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - link "Foto do perfil de clayver___" [ref=e46] [cursor=pointer]:
+              - img "Foto do perfil de clayver___" [ref=e47]
+            - generic [ref=e49]:
+              - generic [ref=e50]: Não perca nenhum post de clayver___
+              - generic [ref=e52]: Cadastre-se no Instagram para ficar por dentro das novidades.
+              - generic [ref=e54]:
+                - text: Ao continuar, você concorda com os
+                - link "Termos de Uso" [ref=e55] [cursor=pointer]:
+                  - /url: https://help.instagram.com/581066165581870/?locale=pt_BR
+                - text: e a
+                - link "Política de Privacidade" [ref=e56] [cursor=pointer]:
+                  - /url: https://privacycenter.instagram.com/policy/
+                - text: do Instagram.
+          - generic [ref=e57]:
+            - link "Cadastre-se" [ref=e60] [cursor=pointer]:
+              - /url: /accounts/emailsignup/
+            - link "Entrar" [ref=e63] [cursor=pointer]:
+              - /url: /accounts/login/?source=desktop_dynamic_landing_dialog
+    - generic [ref=e64]:
+      - generic [ref=e66]:
+        - button [ref=e71]:
+          - generic [ref=e78]:
+            - list [ref=e80]:
+              - listitem [ref=e81]
+              - listitem [ref=e82]:
+                - img [ref=e89]
+              - listitem [ref=e91]:
+                - img [ref=e98]
+            - button [ref=e100] [cursor=pointer]
+        - generic [ref=e103]:
+          - generic [ref=e105]:
+            - button "Foto do perfil de clayver___" [disabled] [ref=e107]:
+              - link "Foto do perfil de clayver___" [disabled] [ref=e109] [cursor=pointer]:
+                - img "Foto do perfil de clayver___" [ref=e110]
+            - generic [ref=e113]:
+              - generic [ref=e115]:
+                - link "clayver___" [ref=e117] [cursor=pointer]:
+                  - /url: /clayver___/
+                  - generic [ref=e120]: clayver___
+                - img "Verificado" [ref=e122]
+              - generic [ref=e124]:
+                - generic [ref=e126]: •
+                - button "Seguir" [ref=e127] [cursor=pointer]
+            - button "Mais opções" [ref=e130] [cursor=pointer]:
+              - img "Mais opções" [ref=e133]
+          - separator [ref=e137]
+          - generic [ref=e139]:
+            - generic [ref=e141]:
+              - link "Foto do perfil de clayver___" [ref=e143] [cursor=pointer]:
+                - /url: /clayver___/
+                - img "Foto do perfil de clayver___" [ref=e144]
+              - generic [ref=e148]:
+                - generic [ref=e149]:
+                  - link "clayver___ Verificado" [ref=e150] [cursor=pointer]:
+                    - /url: /clayver___/
+                    - generic [ref=e152]:
+                      - generic [ref=e153]: clayver___
+                      - img "Verificado" [ref=e155]
+                  - time [ref=e158]: 6 d
+                - generic [ref=e159]:
+                  - text: Ensaio POV Creators.
+                  - text: 📸
+                  - link "@tiveeeeeee" [ref=e160] [cursor=pointer]:
+                    - /url: /tiveeeeeee/
+            - button "Carregar mais comentários" [ref=e162] [cursor=pointer]:
+              - img "Carregar mais comentários" [ref=e164]
+            - generic [ref=e166]:
+              - generic [ref=e169]:
+                - link "Foto do perfil de canalvinitv" [ref=e172] [cursor=pointer]:
+                  - /url: /canalvinitv/
+                  - img "Foto do perfil de canalvinitv" [ref=e173]
+                - generic [ref=e175]:
+                  - generic [ref=e177]:
+                    - generic [ref=e178]:
+                      - link "canalvinitv" [ref=e180] [cursor=pointer]:
+                        - /url: /canalvinitv/
+                        - generic [ref=e183]: canalvinitv
+                      - link "4 d" [ref=e185] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18047249732750461/
+                        - time [ref=e186]: 4 d
+                    - generic [ref=e188]: Braba esse sessão
+                  - generic [ref=e189]:
+                    - button "Curtir" [ref=e190] [cursor=pointer]:
+                      - generic [ref=e191]: Curtir
+                    - button "Responder" [ref=e192] [cursor=pointer]:
+                      - generic [ref=e194]: Responder
+              - generic [ref=e197]:
+                - link "Foto do perfil de sinistro_felix" [ref=e200] [cursor=pointer]:
+                  - /url: /sinistro_felix/
+                  - img "Foto do perfil de sinistro_felix" [ref=e201]
+                - generic [ref=e203]:
+                  - generic [ref=e205]:
+                    - generic [ref=e206]:
+                      - link "sinistro_felix" [ref=e208] [cursor=pointer]:
+                        - /url: /sinistro_felix/
+                        - generic [ref=e211]: sinistro_felix
+                      - link "4 d" [ref=e213] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/17931938976250590/
+                        - time [ref=e214]: 4 d
+                    - generic [ref=e216]: Embasssaaaaaado 🔥
+                  - generic [ref=e217]:
+                    - button "1 curtida" [ref=e218] [cursor=pointer]:
+                      - generic [ref=e220]: 1 curtida
+                    - button "Responder" [ref=e221] [cursor=pointer]:
+                      - generic [ref=e223]: Responder
+              - generic [ref=e226]:
+                - link "Foto do perfil de nt0liveiraph" [ref=e229] [cursor=pointer]:
+                  - /url: /nt0liveiraph/
+                  - img "Foto do perfil de nt0liveiraph" [ref=e230]
+                - generic [ref=e232]:
+                  - generic [ref=e234]:
+                    - generic [ref=e235]:
+                      - link "nt0liveiraph" [ref=e237] [cursor=pointer]:
+                        - /url: /nt0liveiraph/
+                        - generic [ref=e240]: nt0liveiraph
+                      - link "4 d" [ref=e242] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18081652964377577/
+                        - time [ref=e243]: 4 d
+                    - generic [ref=e245]: Máximo respeito!
+                  - generic [ref=e246]:
+                    - button "1 curtida" [ref=e247] [cursor=pointer]:
+                      - generic [ref=e249]: 1 curtida
+                    - button "Responder" [ref=e250] [cursor=pointer]:
+                      - generic [ref=e252]: Responder
+              - generic [ref=e255]:
+                - link "Foto do perfil de lamarraro" [ref=e258] [cursor=pointer]:
+                  - /url: /lamarraro/
+                  - img "Foto do perfil de lamarraro" [ref=e259]
+                - generic [ref=e261]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]:
+                      - link "lamarraro" [ref=e266] [cursor=pointer]:
+                        - /url: /lamarraro/
+                        - generic [ref=e269]: lamarraro
+                      - link "5 d" [ref=e271] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18111372277838786/
+                        - time [ref=e272]: 5 d
+                    - generic [ref=e274]: Elevou o nível
+                  - generic [ref=e275]:
+                    - button "Curtir" [ref=e276] [cursor=pointer]:
+                      - generic [ref=e277]: Curtir
+                    - button "Responder" [ref=e278] [cursor=pointer]:
+                      - generic [ref=e280]: Responder
+              - generic [ref=e283]:
+                - link "Foto do perfil de eusophiasoungo" [ref=e286] [cursor=pointer]:
+                  - /url: /eusophiasoungo/
+                  - img "Foto do perfil de eusophiasoungo" [ref=e287]
+                - generic [ref=e289]:
+                  - generic [ref=e291]:
+                    - generic [ref=e292]:
+                      - link "eusophiasoungo" [ref=e294] [cursor=pointer]:
+                        - /url: /eusophiasoungo/
+                        - generic [ref=e297]: eusophiasoungo
+                      - link "5 d" [ref=e299] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18115710922739573/
+                        - time [ref=e300]: 5 d
+                    - generic [ref=e302]: Ficou insanoooo🔥🔥🔥🔥
+                  - generic [ref=e303]:
+                    - button "Curtir" [ref=e304] [cursor=pointer]:
+                      - generic [ref=e305]: Curtir
+                    - button "Responder" [ref=e306] [cursor=pointer]:
+                      - generic [ref=e308]: Responder
+              - generic [ref=e311]:
+                - link "Foto do perfil de miguelandoft" [ref=e314] [cursor=pointer]:
+                  - /url: /miguelandoft/
+                  - img "Foto do perfil de miguelandoft" [ref=e315]
+                - generic [ref=e317]:
+                  - generic [ref=e319]:
+                    - generic [ref=e320]:
+                      - link "miguelandoft" [ref=e322] [cursor=pointer]:
+                        - /url: /miguelandoft/
+                        - generic [ref=e325]: miguelandoft
+                      - link "6 d" [ref=e327] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18097675496080364/
+                        - time [ref=e328]: 6 d
+                    - generic [ref=e330]: Braboooo🔥
+                  - generic [ref=e331]:
+                    - button "1 curtida" [ref=e332] [cursor=pointer]:
+                      - generic [ref=e334]: 1 curtida
+                    - button "Responder" [ref=e335] [cursor=pointer]:
+                      - generic [ref=e337]: Responder
+              - generic [ref=e340]:
+                - link "Foto do perfil de samuelocattaneo" [ref=e343] [cursor=pointer]:
+                  - /url: /samuelocattaneo/
+                  - img "Foto do perfil de samuelocattaneo" [ref=e344]
+                - generic [ref=e346]:
+                  - generic [ref=e348]:
+                    - generic [ref=e349]:
+                      - link "samuelocattaneo" [ref=e351] [cursor=pointer]:
+                        - /url: /samuelocattaneo/
+                        - generic [ref=e354]: samuelocattaneo
+                      - link "6 d" [ref=e356] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/17892162132333476/
+                        - time [ref=e357]: 6 d
+                    - generic [ref=e359]:
+                      - link "@tiveeeeeee" [ref=e360] [cursor=pointer]:
+                        - /url: /tiveeeeeee/
+                      - text: manda muitooooo
+                  - generic [ref=e361]:
+                    - button "1 curtida" [ref=e362] [cursor=pointer]:
+                      - generic [ref=e364]: 1 curtida
+                    - button "Responder" [ref=e365] [cursor=pointer]:
+                      - generic [ref=e367]: Responder
+              - generic [ref=e370]:
+                - link "Foto do perfil de ayani.exe" [ref=e373] [cursor=pointer]:
+                  - /url: /ayani.exe/
+                  - img "Foto do perfil de ayani.exe" [ref=e374]
+                - generic [ref=e376]:
+                  - generic [ref=e378]:
+                    - generic [ref=e379]:
+                      - link "ayani.exe" [ref=e381] [cursor=pointer]:
+                        - /url: /ayani.exe/
+                        - generic [ref=e384]: ayani.exe
+                      - link "6 d" [ref=e386] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/17867770740669399/
+                        - time [ref=e387]: 6 d
+                    - generic [ref=e389]: quero tá nesse meio algum diaa!
+                  - generic [ref=e390]:
+                    - button "1 curtida" [ref=e391] [cursor=pointer]:
+                      - generic [ref=e393]: 1 curtida
+                    - button "Responder" [ref=e394] [cursor=pointer]:
+                      - generic [ref=e396]: Responder
+              - generic [ref=e399]:
+                - link "Foto do perfil de editwallas" [ref=e402] [cursor=pointer]:
+                  - /url: /editwallas/
+                  - img "Foto do perfil de editwallas" [ref=e403]
+                - generic [ref=e405]:
+                  - generic [ref=e407]:
+                    - generic [ref=e408]:
+                      - link "editwallas Verificado" [ref=e410] [cursor=pointer]:
+                        - /url: /editwallas/
+                        - generic [ref=e412]:
+                          - generic [ref=e413]: editwallas
+                          - img "Verificado" [ref=e415]
+                      - link "6 d" [ref=e418] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/17995022171931671/
+                        - time [ref=e419]: 6 d
+                    - generic [ref=e421]: Que ARTE! Pqp
+                  - generic [ref=e422]:
+                    - button "Curtir" [ref=e423] [cursor=pointer]:
+                      - generic [ref=e424]: Curtir
+                    - button "Responder" [ref=e425] [cursor=pointer]:
+                      - generic [ref=e427]: Responder
+              - generic [ref=e430]:
+                - link "Foto do perfil de matteushessel" [ref=e433] [cursor=pointer]:
+                  - /url: /matteushessel/
+                  - img "Foto do perfil de matteushessel" [ref=e434]
+                - generic [ref=e436]:
+                  - generic [ref=e438]:
+                    - generic [ref=e439]:
+                      - link "matteushessel" [ref=e441] [cursor=pointer]:
+                        - /url: /matteushessel/
+                        - generic [ref=e444]: matteushessel
+                      - link "6 d" [ref=e446] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18060690251457344/
+                        - time [ref=e447]: 6 d
+                    - generic [ref=e449]: 🔥🔥🔥
+                  - generic [ref=e450]:
+                    - button "Curtir" [ref=e451] [cursor=pointer]:
+                      - generic [ref=e452]: Curtir
+                    - button "Responder" [ref=e453] [cursor=pointer]:
+                      - generic [ref=e455]: Responder
+              - generic [ref=e458]:
+                - link "Foto do perfil de efras.pov" [ref=e461] [cursor=pointer]:
+                  - /url: /efras.pov/
+                  - img "Foto do perfil de efras.pov" [ref=e462]
+                - generic [ref=e464]:
+                  - generic [ref=e466]:
+                    - generic [ref=e467]:
+                      - link "efras.pov Verificado" [ref=e469] [cursor=pointer]:
+                        - /url: /efras.pov/
+                        - generic [ref=e471]:
+                          - generic [ref=e472]: efras.pov
+                          - img "Verificado" [ref=e474]
+                      - link "6 d" [ref=e477] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18527563246073909/
+                        - time [ref=e478]: 6 d
+                    - generic [ref=e480]: FODAAAAAAAA
+                  - generic [ref=e481]:
+                    - button "1 curtida" [ref=e482] [cursor=pointer]:
+                      - generic [ref=e484]: 1 curtida
+                    - button "Responder" [ref=e485] [cursor=pointer]:
+                      - generic [ref=e487]: Responder
+              - generic [ref=e490]:
+                - link "Foto do perfil de gomesdefreitasp6" [ref=e493] [cursor=pointer]:
+                  - /url: /gomesdefreitasp6/
+                  - img "Foto do perfil de gomesdefreitasp6" [ref=e494]
+                - generic [ref=e496]:
+                  - generic [ref=e498]:
+                    - generic [ref=e499]:
+                      - link "gomesdefreitasp6" [ref=e501] [cursor=pointer]:
+                        - /url: /gomesdefreitasp6/
+                        - generic [ref=e504]: gomesdefreitasp6
+                      - link "6 d" [ref=e506] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18122890243617293/
+                        - time [ref=e507]: 6 d
+                    - generic [ref=e509]: 👏👏👏👏
+                  - generic [ref=e510]:
+                    - button "Curtir" [ref=e511] [cursor=pointer]:
+                      - generic [ref=e512]: Curtir
+                    - button "Responder" [ref=e513] [cursor=pointer]:
+                      - generic [ref=e515]: Responder
+              - generic [ref=e518]:
+                - link "Foto do perfil de beahessell" [ref=e521] [cursor=pointer]:
+                  - /url: /beahessell/
+                  - img "Foto do perfil de beahessell" [ref=e522]
+                - generic [ref=e524]:
+                  - generic [ref=e526]:
+                    - generic [ref=e527]:
+                      - link "beahessell Verificado" [ref=e529] [cursor=pointer]:
+                        - /url: /beahessell/
+                        - generic [ref=e531]:
+                          - generic [ref=e532]: beahessell
+                          - img "Verificado" [ref=e534]
+                      - link "6 d" [ref=e537] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18115099057682914/
+                        - time [ref=e538]: 6 d
+                    - generic [ref=e540]: 🔥🔥🔥🔥
+                  - generic [ref=e541]:
+                    - button "1 curtida" [ref=e542] [cursor=pointer]:
+                      - generic [ref=e544]: 1 curtida
+                    - button "Responder" [ref=e545] [cursor=pointer]:
+                      - generic [ref=e547]: Responder
+              - generic [ref=e550]:
+                - link "Foto do perfil de beahessell" [ref=e553] [cursor=pointer]:
+                  - /url: /beahessell/
+                  - img "Foto do perfil de beahessell" [ref=e554]
+                - generic [ref=e556]:
+                  - generic [ref=e558]:
+                    - generic [ref=e559]:
+                      - link "beahessell Verificado" [ref=e561] [cursor=pointer]:
+                        - /url: /beahessell/
+                        - generic [ref=e563]:
+                          - generic [ref=e564]: beahessell
+                          - img "Verificado" [ref=e566]
+                      - link "6 d" [ref=e569] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18087566861462650/
+                        - time [ref=e570]: 6 d
+                    - generic [ref=e572]: SENSACIONAL
+                  - generic [ref=e573]:
+                    - button "1 curtida" [ref=e574] [cursor=pointer]:
+                      - generic [ref=e576]: 1 curtida
+                    - button "Responder" [ref=e577] [cursor=pointer]:
+                      - generic [ref=e579]: Responder
+              - generic [ref=e582]:
+                - link "Foto do perfil de thiaguin_ss" [ref=e585] [cursor=pointer]:
+                  - /url: /thiaguin_ss/
+                  - img "Foto do perfil de thiaguin_ss" [ref=e586]
+                - generic [ref=e588]:
+                  - generic [ref=e590]:
+                    - generic [ref=e591]:
+                      - link "thiaguin_ss" [ref=e593] [cursor=pointer]:
+                        - /url: /thiaguin_ss/
+                        - generic [ref=e596]: thiaguin_ss
+                      - link "6 d" [ref=e598] [cursor=pointer]:
+                        - /url: /p/DXc3VSHjpIB/c/18113049295700430/
+                        - time [ref=e599]: 6 d
+                    - generic [ref=e601]: Incrível🔥
+                  - generic [ref=e602]:
+                    - button "Curtir" [ref=e603] [cursor=pointer]:
+                      - generic [ref=e604]: Curtir
+                    - button "Responder" [ref=e605] [cursor=pointer]:
+                      - generic [ref=e607]: Responder
+              - progressbar [ref=e610]:
+                - img "Carregando..." [ref=e611]
+          - generic [ref=e624]:
+            - generic [ref=e625]:
+              - generic [ref=e626]:
+                - button "Curtir" [ref=e629] [cursor=pointer]:
+                  - img "Curtir" [ref=e632]
+                - button "Comentar" [ref=e635] [cursor=pointer]:
+                  - img "Comentar" [ref=e637]
+                - button "57" [ref=e639] [cursor=pointer]
+                - button "Compartilhar" [ref=e640] [cursor=pointer]:
+                  - img "Compartilhar" [ref=e641]
+              - button "Salvar" [ref=e645] [cursor=pointer]:
+                - img "Salvar" [ref=e647]
+            - link "há 6 dias" [ref=e651] [cursor=pointer]:
+              - /url: /clayver___/p/DXc3VSHjpIB/
+              - time [ref=e653]: há 6 dias
+          - generic [ref=e658]:
+            - link "Entrar" [ref=e659] [cursor=pointer]:
+              - /url: /accounts/login/?next=%2Fp%2FDXc3VSHjpIB%2F&source=post_comment_input
+            - text: para curtir ou comentar.
+      - separator [ref=e661]
+      - generic [ref=e662]:
+        - generic [ref=e664]:
+          - text: Mais posts de
+          - link "clayver___" [ref=e665] [cursor=pointer]:
+            - /url: /clayver___/
+        - generic [ref=e668]:
+          - generic [ref=e669]:
+            - link "Clipe" [ref=e671] [cursor=pointer]:
+              - /url: /clayver___/reel/DWXKlb1hrGB/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e676] [cursor=pointer]:
+              - /url: /clayver___/reel/DQsMllQjxEN/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Carrossel" [ref=e681] [cursor=pointer]:
+              - /url: /clayver___/p/DXpkiktgSRj/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e685]:
+            - link "Clipe" [ref=e687] [cursor=pointer]:
+              - /url: /clayver___/reel/DXhhBTzBVE6/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e692] [cursor=pointer]:
+              - /url: /clayver___/reel/DXfXpvmgZsX/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Carrossel" [ref=e697] [cursor=pointer]:
+              - /url: /clayver___/p/DXKIJUXjkf-/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e701]:
+            - link "Clipe" [ref=e703] [cursor=pointer]:
+              - /url: /clayver___/reel/DW7RRPGge17/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e708] [cursor=pointer]:
+              - /url: /clayver___/reel/DWkI6PjgS4k/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+        - generic [ref=e713]:
+          - link "Ver mais posts" [ref=e715] [cursor=pointer]:
+            - /url: /clayver___/
+            - generic [ref=e716]: Ver mais posts
+          - separator [ref=e717]
+  - contentinfo [ref=e718]:
+    - generic [ref=e719]:
+      - generic [ref=e721]:
+        - link "Meta" [ref=e723] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e724]: Meta
+        - link "Sobre" [ref=e726] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e727]: Sobre
+        - link "Blog" [ref=e729] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e730]: Blog
+        - link "Carreiras" [ref=e732] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e733]: Carreiras
+        - link "Ajuda" [ref=e735] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e736]: Ajuda
+        - link "API" [ref=e738] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e739]: API
+        - link "Privacidade" [ref=e741] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e742]: Privacidade
+        - link "Termos" [ref=e744] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e745]: Termos
+        - link "Localizações" [ref=e747] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e748]: Localizações
+        - link "Popular" [ref=e750] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e751]: Popular
+        - link "Instagram Lite" [ref=e753] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e754]: Instagram Lite
+        - link "Meta AI" [ref=e756] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e757]: Meta AI
+        - link "Threads" [ref=e759] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e760]: Threads
+        - link "Upload de contatos e não usuários" [ref=e762] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e763]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e765] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e766]: Meta Verified
+      - generic [ref=e767]:
+        - generic [ref=e768] [cursor=pointer]:
+          - generic [ref=e769]:
+            - generic [ref=e770]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e773]
+          - combobox "Trocar idioma de exibição" [ref=e775]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e777]: © 2026 Instagram from Meta

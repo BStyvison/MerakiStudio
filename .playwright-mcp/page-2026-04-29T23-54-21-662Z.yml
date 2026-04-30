@@ -1,0 +1,219 @@
+- generic [ref=e1]:
+  - generic [ref=e8]:
+    - generic [ref=e10]:
+      - link [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img [ref=e16]
+      - generic [ref=e21]:
+        - link [ref=e23] [cursor=pointer]:
+          - /url: /accounts/login/?next=%2Fleilafonsecasilva%2Fp%2FDXsLLhADqM0%2F&source=desktop_nav
+          - text: Entrar
+        - link [ref=e25] [cursor=pointer]:
+          - /url: /accounts/emailsignup/
+          - text: Cadastre-se
+    - main [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e29]:
+          - button [ref=e34]:
+            - generic [ref=e41]:
+              - list [ref=e43]:
+                - listitem [ref=e44]
+                - listitem [ref=e45]:
+                  - img [ref=e52]
+                - listitem [ref=e54]:
+                  - img [ref=e61]
+              - button [ref=e63] [cursor=pointer]
+          - generic [ref=e66]:
+            - generic [ref=e68]:
+              - button [disabled] [ref=e70]:
+                - link [disabled] [ref=e72] [cursor=pointer]:
+                  - img [ref=e73]
+              - generic [ref=e76]:
+                - link [ref=e80] [cursor=pointer]:
+                  - /url: /leilafonsecasilva/
+                  - generic [ref=e83]: leilafonsecasilva
+                - generic [ref=e84]:
+                  - generic [ref=e86]: •
+                  - button [ref=e87] [cursor=pointer]: Seguir
+              - button [ref=e90] [cursor=pointer]:
+                - img [ref=e93]
+            - separator [ref=e97]
+            - generic [ref=e99]:
+              - generic [ref=e101]:
+                - link [ref=e103] [cursor=pointer]:
+                  - /url: /leilafonsecasilva/
+                  - img [ref=e104]
+                - generic [ref=e108]:
+                  - generic [ref=e109]:
+                    - link [ref=e110] [cursor=pointer]:
+                      - /url: /leilafonsecasilva/
+                      - generic [ref=e113]: leilafonsecasilva
+                    - time [ref=e115]: 1 d
+                  - generic [ref=e116]:
+                    - text: Perdeu um ente querido e tem dúvidas sobre a Pensão por Morte? 💔 Muitos se enganam sobre os prazos! Deslize para o lado e descubra a verdade sobre seus direitos. Não deixe a desinformação te prejudicar. Clique no link da bio para falar com um especialista e garantir o que é seu!
+                    - link [ref=e117] [cursor=pointer]:
+                      - /url: /explore/tags/pensaopormorte/
+                      - text: "#pensaopormorte"
+                    - link [ref=e118] [cursor=pointer]:
+                      - /url: /explore/tags/direitosprevidenci%C3%A1rios/
+                      - text: "#direitosprevidenciários"
+                    - link [ref=e119] [cursor=pointer]:
+                      - /url: /explore/tags/inss/
+                      - text: "#inss"
+              - button [ref=e121] [cursor=pointer]:
+                - img [ref=e123]
+              - generic [ref=e127]:
+                - heading [level=2] [ref=e129]: Ainda não há nenhum comentário.
+                - generic [ref=e131]: Inicie a conversa.
+            - generic [ref=e132]:
+              - generic [ref=e133]:
+                - generic [ref=e134]:
+                  - button [ref=e137] [cursor=pointer]:
+                    - img [ref=e140]
+                  - button [ref=e142] [cursor=pointer]: "9"
+                  - button [ref=e144] [cursor=pointer]:
+                    - img [ref=e146]
+                  - button [ref=e148] [cursor=pointer]:
+                    - img [ref=e149]
+                - button [ref=e153] [cursor=pointer]:
+                  - img [ref=e155]
+              - link [ref=e159] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DXsLLhADqM0/
+                - time [ref=e161]: há 1 dia
+            - generic [ref=e166]:
+              - link [ref=e167] [cursor=pointer]:
+                - /url: /accounts/login/?next=%2Fleilafonsecasilva%2Fp%2FDXsLLhADqM0%2F&source=post_comment_input
+                - text: Entrar
+              - text: para curtir ou comentar.
+        - separator [ref=e169]
+        - generic [ref=e170]:
+          - generic [ref=e172]:
+            - text: Mais posts de
+            - link [ref=e173] [cursor=pointer]:
+              - /url: /leilafonsecasilva/
+              - text: leilafonsecasilva
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - link [ref=e179] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DWFO655jnkD/
+                - img [ref=e182]
+              - link [ref=e185] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DWXOscfjhTP/
+                - img [ref=e188]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e191] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DWCwGaLDjBX/
+                - img [ref=e194]
+            - generic [ref=e196]:
+              - link [ref=e198] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DVuDsDSDl9M/
+                - img [ref=e201]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e204] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DVbcmEbDiKt/
+                - img [ref=e207]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e210] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DVMi7ByDmIO/
+                - img [ref=e213]
+                - generic:
+                  - generic:
+                    - img
+            - generic [ref=e215]:
+              - link [ref=e217] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DUl60g5jmXW/
+                - img [ref=e220]
+                - generic:
+                  - generic:
+                    - img
+              - link [ref=e223] [cursor=pointer]:
+                - /url: /leilafonsecasilva/p/DUHeK3njmlB/
+                - img [ref=e226]
+          - generic [ref=e229]:
+            - link [ref=e231] [cursor=pointer]:
+              - /url: /leilafonsecasilva/
+              - generic [ref=e232]: Ver mais posts
+            - separator [ref=e233]
+    - contentinfo [ref=e234]:
+      - generic [ref=e235]:
+        - generic [ref=e237]:
+          - link [ref=e239] [cursor=pointer]:
+            - /url: https://about.meta.com/
+            - generic [ref=e240]: Meta
+          - link [ref=e242] [cursor=pointer]:
+            - /url: https://about.instagram.com/
+            - generic [ref=e243]: Sobre
+          - link [ref=e245] [cursor=pointer]:
+            - /url: https://about.instagram.com/blog/
+            - generic [ref=e246]: Blog
+          - link [ref=e248] [cursor=pointer]:
+            - /url: https://about.instagram.com/about-us/careers
+            - generic [ref=e249]: Carreiras
+          - link [ref=e251] [cursor=pointer]:
+            - /url: https://help.instagram.com/
+            - generic [ref=e252]: Ajuda
+          - link [ref=e254] [cursor=pointer]:
+            - /url: https://developers.facebook.com/docs/instagram
+            - generic [ref=e255]: API
+          - link [ref=e257] [cursor=pointer]:
+            - /url: /legal/privacy/
+            - generic [ref=e258]: Privacidade
+          - link [ref=e260] [cursor=pointer]:
+            - /url: /legal/terms/
+            - generic [ref=e261]: Termos
+          - link [ref=e263] [cursor=pointer]:
+            - /url: /explore/locations/
+            - generic [ref=e264]: Localizações
+          - link [ref=e266] [cursor=pointer]:
+            - /url: /popular/
+            - generic [ref=e267]: Popular
+          - link [ref=e269] [cursor=pointer]:
+            - /url: /web/lite/
+            - generic [ref=e270]: Instagram Lite
+          - link [ref=e272] [cursor=pointer]:
+            - /url: https://www.meta.ai/?utm_source=foa_web_footer
+            - generic [ref=e273]: Meta AI
+          - link [ref=e275] [cursor=pointer]:
+            - /url: https://www.threads.com/
+            - generic [ref=e276]: Threads
+          - link [ref=e278] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/instagram/261704639352628
+            - generic [ref=e279]: Upload de contatos e não usuários
+          - link [ref=e281] [cursor=pointer]:
+            - /url: /accounts/meta_verified/?entrypoint=web_footer
+            - generic [ref=e282]: Meta Verified
+        - generic [ref=e283]:
+          - generic [ref=e284] [cursor=pointer]:
+            - generic [ref=e285]:
+              - generic [ref=e286]: Português (Brasil)
+              - img [ref=e289]
+            - combobox [ref=e291]
+          - generic [ref=e293]: © 2026 Instagram from Meta
+  - dialog [ref=e305]:
+    - generic [ref=e306]:
+      - button "Fechar" [active] [ref=e308] [cursor=pointer]:
+        - img "Fechar" [ref=e310]
+      - generic [ref=e314]:
+        - generic [ref=e315]:
+          - link "Foto do perfil de leilafonsecasilva" [ref=e317] [cursor=pointer]:
+            - img "Foto do perfil de leilafonsecasilva" [ref=e318]
+          - generic [ref=e320]:
+            - generic [ref=e321]: Não perca nenhum post de leilafonsecasilva
+            - generic [ref=e323]: Cadastre-se no Instagram para ficar por dentro das novidades.
+            - generic [ref=e325]:
+              - text: Ao continuar, você concorda com os
+              - link "Termos de Uso" [ref=e326] [cursor=pointer]:
+                - /url: https://help.instagram.com/581066165581870/?locale=pt_BR
+              - text: e a
+              - link "Política de Privacidade" [ref=e327] [cursor=pointer]:
+                - /url: https://privacycenter.instagram.com/policy/
+              - text: do Instagram.
+        - generic [ref=e328]:
+          - button "Cadastre-se" [ref=e331] [cursor=pointer]
+          - button "Entrar" [ref=e334] [cursor=pointer]

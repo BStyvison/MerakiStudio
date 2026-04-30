@@ -1,0 +1,44 @@
+squad_code: "producao-mensal-clientes"
+purpose: "Criar e gerenciar conteúdo mensal para múltiplos clientes com padronização, personalização e escala. Cada run serve um cliente específico, passando por investigação opcional de referências, planejamento mensal, produção em lote (post estático, carrossel, stories, criativos de tráfego pago, roteiros de vídeo) e design condicional."
+domain: "content"
+
+company:
+  name: "Meraki"
+  tone: "Estratégico, próximo e orientado a resultados"
+  products: "Planejamento e produção de conteúdo estratégico para redes sociais, gestão de redes sociais, posicionamento de marca"
+
+language: "Português (Brasil)"
+
+context:
+  audience: "Pequenas e médias empresas — profissionais autônomos (médicos, advogados, nutricionistas), restaurantes, indústria e outros segmentos"
+  platforms: "Instagram (feed, reels, stories) + criativos para tráfego pago + roteiros de vídeo"
+  tone: "Casual-profissional, adaptado por nicho. Tom autêntico, não corporativo. Opinião e ensinamento como pilares."
+  multi_client: true
+  client_selection: "checkpoint no início de cada run — briefing do cliente informado pelo usuário"
+  design_conditional: true
+  design_only_if_client_uses_design: true
+  briefing_source: "Se briefing → priorizar. Se não → usar tendências, notícias e benchmarks do nicho"
+
+tools_needed:
+  - "web_search"
+  - "web_fetch"
+  - "template-designer"
+  - "image-creator"
+
+investigation:
+  enabled: true
+  profiles:
+    - url: "https://www.instagram.com/clayver___/"
+      platform: "instagram"
+      investigation_mode: "profile_3"
+    - url: "https://www.instagram.com/jeanoliveirasm/"
+      platform: "instagram"
+      investigation_mode: "profile_3"
+    - url: "https://www.instagram.com/hanahfranklin/"
+      platform: "instagram"
+      investigation_mode: "profile_3"
+
+target_formats:
+  - "instagram-feed"
+  - "instagram-stories"
+  - "instagram-reels"

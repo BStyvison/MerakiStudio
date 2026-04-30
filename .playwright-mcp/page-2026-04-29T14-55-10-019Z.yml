@@ -1,0 +1,338 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e19]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e26] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fhanahfranklin%2F&source=desktop_nav
+      - link "Cadastre-se" [ref=e28] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - button "Foto do perfil de hanahfranklin" [disabled] [ref=e34]:
+          - link "Foto do perfil de hanahfranklin" [disabled] [ref=e36]:
+            - img "Foto do perfil de hanahfranklin" [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - heading "hanahfranklin" [level=2] [ref=e41]
+            - button "Opções" [ref=e43] [cursor=pointer]:
+              - img "Opções" [ref=e45]
+          - generic [ref=e50]: Hanah Franklin | CRIADORA 🔮
+          - list [ref=e52]:
+            - listitem [ref=e53]:
+              - link "1.452 posts" [ref=e55] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e56]:
+                  - generic [ref=e57]: "1.452"
+                  - text: posts
+            - listitem [ref=e58]:
+              - link "893 mil seguidores" [ref=e60] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e61]:
+                  - generic "893.431" [ref=e62]: 893 mil
+                  - text: seguidores
+            - listitem [ref=e63]:
+              - link "102 seguindo" [ref=e65] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e66]:
+                  - generic [ref=e67]: "102"
+                  - text: seguindo
+          - generic [ref=e69]:
+            - generic [ref=e71]: Empreendedor(a)
+            - generic [ref=e74]: 💯
+      - menu [ref=e75]:
+        - generic [ref=e77]:
+          - list [ref=e79]:
+            - listitem [ref=e80]
+            - listitem [ref=e81]
+            - listitem [ref=e82]:
+              - menuitem "Ver destaque de DESAFIO DESAFIO" [ref=e84] [cursor=pointer]:
+                - link "Ver destaque de DESAFIO" [ref=e85]:
+                  - /url: /stories/highlights/18060315221395372/
+                  - button "Foto do perfil de DESAFIO" [disabled] [ref=e86]:
+                    - img "Foto do perfil de DESAFIO" [ref=e89]
+                - generic [ref=e92]: DESAFIO
+            - listitem [ref=e93]:
+              - menuitem "Ver destaque de comunidade CDF comunidade CDF" [ref=e95] [cursor=pointer]:
+                - link "Ver destaque de comunidade CDF" [ref=e96]:
+                  - /url: /stories/highlights/17939581845169499/
+                  - button "Foto do perfil de comunidade CDF" [disabled] [ref=e97]:
+                    - img "Foto do perfil de comunidade CDF" [ref=e100]
+                - generic [ref=e103]: comunidade CDF
+            - listitem [ref=e104]:
+              - menuitem "Ver destaque de palestras palestras" [ref=e106] [cursor=pointer]:
+                - link "Ver destaque de palestras" [ref=e107]:
+                  - /url: /stories/highlights/18042710915442726/
+                  - button "Foto do perfil de palestras" [disabled] [ref=e108]:
+                    - img "Foto do perfil de palestras" [ref=e111]
+                - generic [ref=e114]: palestras
+            - listitem [ref=e115]:
+              - menuitem "Ver destaque de TEDx speaker TEDx speaker" [ref=e117] [cursor=pointer]:
+                - link "Ver destaque de TEDx speaker" [ref=e118]:
+                  - /url: /stories/highlights/18559742179034328/
+                  - button "Foto do perfil de TEDx speaker" [disabled] [ref=e119]:
+                    - img "Foto do perfil de TEDx speaker" [ref=e122]
+                - generic [ref=e125]: TEDx speaker
+            - listitem [ref=e126]:
+              - menuitem "Ver destaque de 🎨 🎨" [ref=e128] [cursor=pointer]:
+                - link "Ver destaque de 🎨" [ref=e129]:
+                  - /url: /stories/highlights/17862578196481318/
+                  - button "Foto do perfil de 🎨" [disabled] [ref=e130]:
+                    - img "Foto do perfil de 🎨" [ref=e133]
+                - generic [ref=e136]: 🎨
+            - listitem [ref=e137]:
+              - menuitem "Ver destaque de gravação gravação" [ref=e139] [cursor=pointer]:
+                - link "Ver destaque de gravação" [ref=e140]:
+                  - /url: /stories/highlights/18395441245183379/
+                  - button "Foto do perfil de gravação" [disabled] [ref=e141]:
+                    - img "Foto do perfil de gravação" [ref=e144]
+                - generic [ref=e147]: gravação
+            - listitem [ref=e148]:
+              - menuitem "Ver destaque de alunos FCC alunos FCC" [ref=e150] [cursor=pointer]:
+                - link "Ver destaque de alunos FCC" [ref=e151]:
+                  - /url: /stories/highlights/18536674063016136/
+                  - button "Foto do perfil de alunos FCC" [disabled] [ref=e152]:
+                    - img "Foto do perfil de alunos FCC" [ref=e155]
+                - generic [ref=e158]: alunos FCC
+            - listitem [ref=e159]:
+              - menuitem "Ver destaque de criando para… criando para…" [ref=e161] [cursor=pointer]:
+                - link "Ver destaque de criando para…" [ref=e162]:
+                  - /url: /stories/highlights/17896729295993454/
+                  - button "Foto do perfil de criando para…" [disabled] [ref=e163]:
+                    - img "Foto do perfil de criando para…" [ref=e166]
+                - generic [ref=e169]: criando para…
+            - listitem [ref=e170]:
+              - menuitem "Ver destaque de FCC FCC" [ref=e172] [cursor=pointer]:
+                - link "Ver destaque de FCC" [ref=e173]:
+                  - /url: /stories/highlights/18095706634600224/
+                  - button "Foto do perfil de FCC" [disabled] [ref=e174]:
+                    - img "Foto do perfil de FCC" [ref=e177]
+                - generic [ref=e180]: FCC
+            - listitem [ref=e181]:
+              - menuitem "Ver destaque de 📸 📸" [ref=e183] [cursor=pointer]:
+                - link "Ver destaque de 📸" [ref=e184]:
+                  - /url: /stories/highlights/17908571163076386/
+                  - button "Foto do perfil de 📸" [disabled] [ref=e185]:
+                    - img "Foto do perfil de 📸" [ref=e188]
+                - generic [ref=e191]: 📸
+            - listitem [ref=e192]:
+              - menuitem "Ver destaque de 10 anos ❤️‍🔥 10 anos ❤️‍🔥" [ref=e194] [cursor=pointer]:
+                - link "Ver destaque de 10 anos ❤️‍🔥" [ref=e195]:
+                  - /url: /stories/highlights/18006998762529541/
+                  - button "Foto do perfil de 10 anos ❤️‍🔥" [disabled] [ref=e196]:
+                    - img "Foto do perfil de 10 anos ❤️‍🔥" [ref=e199]
+                - generic [ref=e202]: 10 anos ❤️‍🔥
+            - listitem [ref=e203]:
+              - menuitem "Ver destaque de Imersão CDF Imersão CDF" [ref=e205] [cursor=pointer]:
+                - link "Ver destaque de Imersão CDF" [ref=e206]:
+                  - /url: /stories/highlights/18059417846019254/
+                  - button "Foto do perfil de Imersão CDF" [disabled] [ref=e207]:
+                    - img "Foto do perfil de Imersão CDF" [ref=e210]
+                - generic [ref=e213]: Imersão CDF
+          - button "Avançar" [ref=e214] [cursor=pointer]
+      - generic [ref=e216]:
+        - tablist [ref=e217]:
+          - link "Posts" [ref=e219] [cursor=pointer]:
+            - /url: /hanahfranklin/
+            - img "Posts" [ref=e221]
+          - link "Reels" [ref=e232] [cursor=pointer]:
+            - /url: "#"
+            - img "Reels" [ref=e234]
+          - link "Marcados" [ref=e237] [cursor=pointer]:
+            - /url: "#"
+            - img "Marcados" [ref=e239]
+        - tabpanel
+      - article [ref=e243]:
+        - generic [ref=e245]:
+          - generic [ref=e246]:
+            - link "Photo shared by Hanah Franklin | CRIADORA 🔮 on April 22, 2026 tagging @alefmarqs. May be an image of people kissing, ocean and text that says 'fizemos uma das trilhas mais desafiadoras de desafiadorasdefloripa floripa'. Carrossel" [ref=e248] [cursor=pointer]:
+              - /url: /hanahfranklin/p/DXbvWWiDaKt/
+              - img "Photo shared by Hanah Franklin | CRIADORA 🔮 on April 22, 2026 tagging @alefmarqs. May be an image of people kissing, ocean and text that says 'fizemos uma das trilhas mais desafiadoras de desafiadorasdefloripa floripa'." [ref=e251]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - 'link "eu tinha medo do escuro, depois medo de falhar. mas agora escolhi ter medo de desistir pelo medo - e só assim pude acender a luz e ver as coisas mudarem. ☀️ 🎥: @clayver___ foi uma honra ser dirigida por VOCÊ e seu time, obrigada por cada troca. o melhor!!!!! 💙 Clipe" [ref=e254] [cursor=pointer]':
+              - /url: /hanahfranklin/reel/DXZQuU3ja97/
+              - 'img "eu tinha medo do escuro, depois medo de falhar. mas agora escolhi ter medo de desistir pelo medo - e só assim pude acender a luz e ver as coisas mudarem. ☀️ 🎥: @clayver___ foi uma honra ser dirigida por VOCÊ e seu time, obrigada por cada troca. o melhor!!!!! 💙" [ref=e257]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "uma carta pra você aberta pra VOCÊ, meu agradecimento aos participantes e minha promessa ao meu futuro! 💌💯🔮 Clipe" [ref=e260] [cursor=pointer]:
+              - /url: /hanahfranklin/reel/DXSWgdXDuCY/
+              - img "uma carta pra você aberta pra VOCÊ, meu agradecimento aos participantes e minha promessa ao meu futuro! 💌💯🔮" [ref=e263]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e265]:
+            - 'link "💯 FORMATO COMBINADO é o último formato do desafio, e ele é o 1º passo para encontrar O SEU formato, com sua própria personalidade: você une 2 ou mais formatos que você mais gosta e cria algo único seu. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato! Clipe" [ref=e267] [cursor=pointer]':
+              - /url: /hanahfranklin/reel/DXMnTRgjf2C/
+              - 'img "💯 FORMATO COMBINADO é o último formato do desafio, e ele é o 1º passo para encontrar O SEU formato, com sua própria personalidade: você une 2 ou mais formatos que você mais gosta e cria algo único seu. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato!" [ref=e270]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "são só opiniões :) e você também tem a SUA! 🔮 vai viver, você cria o seu futuro!" [ref=e273] [cursor=pointer]:
+              - /url: /hanahfranklin/p/DXMdScxDcyT/
+              - img "são só opiniões :) e você também tem a SUA! 🔮 vai viver, você cria o seu futuro!" [ref=e276]
+            - link "💯 O NARRADOR (que é diferente de “narrado”) é um formato que começou como uma trend, mas funcionou tanto de formas originais que virou um formato oficial até hoje (o capcut tem essa ferramenta de narrador) - ele é super envolvente já que você conversa com “uma voz do além”. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato! Clipe" [ref=e279] [cursor=pointer]:
+              - /url: /hanahfranklin/reel/DXJ9vPyDSSN/
+              - img "💯 O NARRADOR (que é diferente de “narrado”) é um formato que começou como uma trend, mas funcionou tanto de formas originais que virou um formato oficial até hoje (o capcut tem essa ferramenta de narrador) - ele é super envolvente já que você conversa com “uma voz do além”. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato!" [ref=e282]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e284]:
+            - link "Photo by Hanah Franklin | CRIADORA 🔮 on April 15, 2026. May be an image of top and text that says 'nunca é tarde para recomeçar (sim, de novo) seu Eu do futuro agradece. 西き山 た'." [ref=e286] [cursor=pointer]:
+              - /url: /hanahfranklin/p/DXJ4BoIjcLE/
+              - img "Photo by Hanah Franklin | CRIADORA 🔮 on April 15, 2026. May be an image of top and text that says 'nunca é tarde para recomeçar (sim, de novo) seu Eu do futuro agradece. 西き山 た'." [ref=e289]
+            - link "Photo by Hanah Franklin | CRIADORA 🔮 on April 15, 2026. May be a meme of brownie, pie, cake, top and text that says 'em apenas 16 dias...'. Carrossel" [ref=e292] [cursor=pointer]:
+              - /url: /hanahfranklin/p/DXJ10g5DXHP/
+              - img "Photo by Hanah Franklin | CRIADORA 🔮 on April 15, 2026. May be a meme of brownie, pie, cake, top and text that says 'em apenas 16 dias...'." [ref=e295]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "Photo by Hanah Franklin | CRIADORA 🔮 on April 15, 2026. May be an image of one or more people, poster and text that says 'você NÃO precisa de um cenário novo'. Carrossel" [ref=e298] [cursor=pointer]:
+              - /url: /hanahfranklin/p/DXJsvcPjdRu/
+              - img "Photo by Hanah Franklin | CRIADORA 🔮 on April 15, 2026. May be an image of one or more people, poster and text that says 'você NÃO precisa de um cenário novo'." [ref=e301]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e303]:
+            - link "💯 ANALOGIA é um formato que funciona porque facilita o entendimento do seu público para e compreender a mensagem que você quer transmitir. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato! Clipe" [ref=e305] [cursor=pointer]:
+              - /url: /hanahfranklin/reel/DXHYCNIjYbP/
+              - img "💯 ANALOGIA é um formato que funciona porque facilita o entendimento do seu público para e compreender a mensagem que você quer transmitir. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato!" [ref=e308]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Photo by Hanah Franklin | CRIADORA 🔮 on April 13, 2026. May be a meme of one or more people, hair, top and text that says 'hoje eu tenho ESSE cenário porque ela começou com uma parede oranca e um led baratinho'. Carrossel" [ref=e311] [cursor=pointer]:
+              - /url: /hanahfranklin/p/DXFnh0fDeZy/
+              - img "Photo by Hanah Franklin | CRIADORA 🔮 on April 13, 2026. May be a meme of one or more people, hair, top and text that says 'hoje eu tenho ESSE cenário porque ela começou com uma parede oranca e um led baratinho'." [ref=e314]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "💯 CRIATIVO-PREGUIÇOSO é um formato pros preguiçosos de plantão 😅 Onde você só gasta energia pensando em um gancho chamativo/ criativo e depois passa o resto do vídeo de forma simples, apenas falando pra câmera. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato! Clipe" [ref=e317] [cursor=pointer]:
+              - /url: /hanahfranklin/reel/DXFCXLADb-c/
+              - img "💯 CRIATIVO-PREGUIÇOSO é um formato pros preguiçosos de plantão 😅 Onde você só gasta energia pensando em um gancho chamativo/ criativo e depois passa o resto do vídeo de forma simples, apenas falando pra câmera. Topa o Desafio? Escreva FORMATO CRIATIVO para acessar a plataforma, lá tem uma curadoria de referências pra você criar usando ele e na comunidade tem aula ao vivo de como editar esse formato!" [ref=e320]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+        - progressbar [ref=e323]:
+          - img "Carregando..." [ref=e324]
+  - contentinfo [ref=e337]:
+    - generic [ref=e338]:
+      - generic [ref=e340]:
+        - link "Meta" [ref=e342] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e343]: Meta
+        - link "Sobre" [ref=e345] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e346]: Sobre
+        - link "Blog" [ref=e348] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e349]: Blog
+        - link "Carreiras" [ref=e351] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e352]: Carreiras
+        - link "Ajuda" [ref=e354] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e355]: Ajuda
+        - link "API" [ref=e357] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e358]: API
+        - link "Privacidade" [ref=e360] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e361]: Privacidade
+        - link "Termos" [ref=e363] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e364]: Termos
+        - link "Localizações" [ref=e366] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e367]: Localizações
+        - link "Popular" [ref=e369] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e370]: Popular
+        - link "Instagram Lite" [ref=e372] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e373]: Instagram Lite
+        - link "Meta AI" [ref=e375] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e376]: Meta AI
+        - link "Threads" [ref=e378] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e379]: Threads
+        - link "Upload de contatos e não usuários" [ref=e381] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e382]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e384] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e385]: Meta Verified
+      - generic [ref=e386]:
+        - generic [ref=e387] [cursor=pointer]:
+          - generic [ref=e388]:
+            - generic [ref=e389]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e392]
+          - combobox "Trocar idioma de exibição" [ref=e394]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e396]: © 2026 Instagram from Meta

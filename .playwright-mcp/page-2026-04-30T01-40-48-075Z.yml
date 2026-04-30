@@ -1,0 +1,340 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e441] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e442]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e443] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Farianafurtadoadv%2F&source=desktop_nav
+      - link "Cadastre-se" [ref=e444] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - button "Foto do perfil de arianafurtadoadv" [disabled] [ref=e445]:
+          - link "Foto do perfil de arianafurtadoadv" [disabled] [ref=e446]:
+            - img "Foto do perfil de arianafurtadoadv" [ref=e447]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - heading "arianafurtadoadv" [level=2] [ref=e448]
+              - img "Verificado" [ref=e449]
+            - button "Opções" [ref=e450] [cursor=pointer]:
+              - img "Opções" [ref=e451]
+          - generic [ref=e53]: Advogada | Ariana Furtado | Parnaíba
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "1.265 posts" [ref=e452] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e59]:
+                  - generic [ref=e60]: "1.265"
+                  - text: posts
+            - listitem [ref=e61]:
+              - link "8.035 seguidores" [ref=e453] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e64]:
+                  - generic "8.035" [ref=e454]
+                  - text: seguidores
+            - listitem [ref=e66]:
+              - link "2.405 seguindo" [ref=e455] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e69]:
+                  - generic [ref=e70]: "2.405"
+                  - text: seguindo
+          - generic [ref=e74]:
+            - generic [ref=e76]:
+              - text: 📜 A justiça é a rainha das virtudes sociais
+              - text: 👉 Desvendando o Direito Previdenciário para você!
+              - text: 👩‍⚖️ Advogada | 🏡 Mãe do
+            - generic [ref=e77]:
+              - text: ...
+              - button "mais" [ref=e456] [cursor=pointer]:
+                - generic [ref=e79]: mais
+      - menu [ref=e80]:
+        - generic [ref=e82]:
+          - list [ref=e84]:
+            - listitem [ref=e85]
+            - listitem [ref=e86]
+            - listitem [ref=e87]:
+              - menuitem "Ver destaque de Comece aqui Comece aqui" [ref=e457] [cursor=pointer]:
+                - link "Ver destaque de Comece aqui" [ref=e458]:
+                  - /url: /stories/highlights/18046665685509460/
+                  - button "Foto do perfil de Comece aqui" [disabled] [ref=e459]:
+                    - img "Foto do perfil de Comece aqui" [ref=e460]
+                - generic [ref=e97]: Comece aqui
+            - listitem [ref=e98]:
+              - menuitem "Ver destaque de Switzerland Switzerland" [ref=e461] [cursor=pointer]:
+                - link "Ver destaque de Switzerland" [ref=e462]:
+                  - /url: /stories/highlights/18178456165378337/
+                  - button "Foto do perfil de Switzerland" [disabled] [ref=e463]:
+                    - img "Foto do perfil de Switzerland" [ref=e464]
+                - generic [ref=e108]: Switzerland
+            - listitem [ref=e109]:
+              - menuitem "Ver destaque de Localização Localização" [ref=e465] [cursor=pointer]:
+                - link "Ver destaque de Localização" [ref=e466]:
+                  - /url: /stories/highlights/17895518231876218/
+                  - button "Foto do perfil de Localização" [disabled] [ref=e467]:
+                    - img "Foto do perfil de Localização" [ref=e468]
+                - generic [ref=e119]: Localização
+            - listitem [ref=e120]:
+              - menuitem "Ver destaque de Wedding 💒 Wedding 💒" [ref=e469] [cursor=pointer]:
+                - link "Ver destaque de Wedding 💒" [ref=e470]:
+                  - /url: /stories/highlights/17922480229499992/
+                  - button "Foto do perfil de Wedding 💒" [disabled] [ref=e471]:
+                    - img "Foto do perfil de Wedding 💒" [ref=e472]
+                - generic [ref=e130]: Wedding 💒
+            - listitem [ref=e131]:
+              - menuitem "Ver destaque de Ariana e Deo Ariana e Deo" [ref=e473] [cursor=pointer]:
+                - link "Ver destaque de Ariana e Deo" [ref=e474]:
+                  - /url: /stories/highlights/18125870467005328/
+                  - button "Foto do perfil de Ariana e Deo" [disabled] [ref=e475]:
+                    - img "Foto do perfil de Ariana e Deo" [ref=e476]
+                - generic [ref=e141]: Ariana e Deo
+            - listitem [ref=e142]:
+              - menuitem "Ver destaque de São Paulo São Paulo" [ref=e477] [cursor=pointer]:
+                - link "Ver destaque de São Paulo" [ref=e478]:
+                  - /url: /stories/highlights/17878397050467285/
+                  - button "Foto do perfil de São Paulo" [disabled] [ref=e479]:
+                    - img "Foto do perfil de São Paulo" [ref=e480]
+                - generic [ref=e152]: São Paulo
+            - listitem [ref=e153]:
+              - menuitem "Ver destaque de Jericoacoara-CE Jericoacoara-CE" [ref=e481] [cursor=pointer]:
+                - link "Ver destaque de Jericoacoara-CE" [ref=e482]:
+                  - /url: /stories/highlights/17971158292121794/
+                  - button "Foto do perfil de Jericoacoara-CE" [disabled] [ref=e483]:
+                    - img "Foto do perfil de Jericoacoara-CE" [ref=e484]
+                - generic [ref=e163]: Jericoacoara-CE
+            - listitem [ref=e164]:
+              - menuitem "Ver destaque de France France" [ref=e485] [cursor=pointer]:
+                - link "Ver destaque de France" [ref=e486]:
+                  - /url: /stories/highlights/18051891745003003/
+                  - button "Foto do perfil de France" [disabled] [ref=e487]:
+                    - img "Foto do perfil de France" [ref=e488]
+                - generic [ref=e174]: France
+            - listitem [ref=e175]:
+              - menuitem "Ver destaque de Netherlands Netherlands" [ref=e489] [cursor=pointer]:
+                - link "Ver destaque de Netherlands" [ref=e490]:
+                  - /url: /stories/highlights/18037667125083823/
+                  - button "Foto do perfil de Netherlands" [disabled] [ref=e491]:
+                    - img "Foto do perfil de Netherlands" [ref=e492]
+                - generic [ref=e185]: Netherlands
+            - listitem [ref=e186]:
+              - menuitem "Ver destaque de Belgium Belgium" [ref=e493] [cursor=pointer]:
+                - link "Ver destaque de Belgium" [ref=e494]:
+                  - /url: /stories/highlights/18025298011137322/
+                  - button "Foto do perfil de Belgium" [disabled] [ref=e495]:
+                    - img "Foto do perfil de Belgium" [ref=e496]
+                - generic [ref=e196]: Belgium
+          - button "Avançar" [ref=e497] [cursor=pointer]
+      - generic [ref=e199]:
+        - tablist [ref=e200]:
+          - link "Posts" [ref=e498] [cursor=pointer]:
+            - /url: /arianafurtadoadv/
+            - img "Posts" [ref=e499]
+          - link "Reels" [ref=e500] [cursor=pointer]:
+            - /url: "#"
+            - img "Reels" [ref=e501]
+          - link "Marcados" [ref=e502] [cursor=pointer]:
+            - /url: "#"
+            - img "Marcados" [ref=e503]
+        - tabpanel
+      - article [ref=e226]:
+        - generic [ref=e228]:
+          - generic [ref=e229]:
+            - 'link "⚠️ ATENÇÃO! ⚠️ Para sua segurança, informamos que nosso atendimento é realizado exclusivamente pelo número (86) 99486-9315 ✅ Qualquer outro contato que tente se passar por nosso escritório deve ser desconsiderado. Estamos comprometidos com a sua proteção e transparência. 📢 Fique atento(a): proteja-se contra fraudes! Ícone de post fixado" [ref=e504] [cursor=pointer]':
+              - /url: /arianafurtadoadv/p/DKKR99EN4md/
+              - 'img "⚠️ ATENÇÃO! ⚠️ Para sua segurança, informamos que nosso atendimento é realizado exclusivamente pelo número (86) 99486-9315 ✅ Qualquer outro contato que tente se passar por nosso escritório deve ser desconsiderado. Estamos comprometidos com a sua proteção e transparência. 📢 Fique atento(a): proteja-se contra fraudes!" [ref=e505]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Ícone de post fixado"
+            - link "⚕️ Algumas doenças graves podem dispensar a carência mínima exigida para determinados benefícios previdenciários, como auxílio por incapacidade e aposentadoria por incapacidade permanente. 📄 Isso acontece porque a lei reconhece que determinadas condições de saúde podem gerar incapacidade repentina, exigindo proteção imediata do sistema previdenciário. ⚖️ Mesmo assim, a dispensa é apenas da carência mínima, não da necessidade de vínculo com o INSS ou da comprovação médica da incapacidade. Carrossel" [ref=e506] [cursor=pointer]:
+              - /url: /arianafurtadoadv/p/DXomQSDjWus/
+              - img "⚕️ Algumas doenças graves podem dispensar a carência mínima exigida para determinados benefícios previdenciários, como auxílio por incapacidade e aposentadoria por incapacidade permanente. 📄 Isso acontece porque a lei reconhece que determinadas condições de saúde podem gerar incapacidade repentina, exigindo proteção imediata do sistema previdenciário. ⚖️ Mesmo assim, a dispensa é apenas da carência mínima, não da necessidade de vínculo com o INSS ou da comprovação médica da incapacidade." [ref=e507]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "👵 Muita gente acredita que o cuidador recebe um valor direto, mas o adicional existe para reforçar a renda do aposentado que precisa de ajuda constante. 🧾 O acréscimo é aplicado ao benefício quando há comprovação de dependência para atividades diárias, não criando pagamento separado ao cuidador. 📲 Entender essa diferença evita expectativas erradas e ajuda a buscar orientação correta antes de fazer qualquer solicitação. Clipe" [ref=e508] [cursor=pointer]:
+              - /url: /arianafurtadoadv/reel/DXg4AvuDMrd/
+              - img "👵 Muita gente acredita que o cuidador recebe um valor direto, mas o adicional existe para reforçar a renda do aposentado que precisa de ajuda constante. 🧾 O acréscimo é aplicado ao benefício quando há comprovação de dependência para atividades diárias, não criando pagamento separado ao cuidador. 📲 Entender essa diferença evita expectativas erradas e ajuda a buscar orientação correta antes de fazer qualquer solicitação." [ref=e509]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e245]:
+            - link "🔎 A biometria passou a ser exigida em alguns casos para reforçar a segurança no pagamento dos benefícios previdenciários. 📄 A medida busca evitar fraudes e garantir que os valores sejam recebidos pela pessoa que realmente tem direito ao benefício. ⚖️ Com esse controle, o INSS consegue manter maior transparência e segurança na gestão dos pagamentos realizados aos segurados. Carrossel" [ref=e510] [cursor=pointer]:
+              - /url: /arianafurtadoadv/p/DXbuSSPgfsp/
+              - img "🔎 A biometria passou a ser exigida em alguns casos para reforçar a segurança no pagamento dos benefícios previdenciários. 📄 A medida busca evitar fraudes e garantir que os valores sejam recebidos pela pessoa que realmente tem direito ao benefício. ⚖️ Com esse controle, o INSS consegue manter maior transparência e segurança na gestão dos pagamentos realizados aos segurados." [ref=e511]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "📄 No dia a dia do direito previdenciário, é comum ouvir relatos de pessoas que trabalharam por anos e ainda assim acreditam não ter direito a nenhum benefício. ⚖️ Muitas vezes, o problema não está na falta de direito, mas em informações incompletas, pedidos mal feitos ou benefícios que simplesmente nunca foram solicitados por falta de orientação. Carrossel" [ref=e512] [cursor=pointer]:
+              - /url: /arianafurtadoadv/p/DXWkrTOCCKo/
+              - img "📄 No dia a dia do direito previdenciário, é comum ouvir relatos de pessoas que trabalharam por anos e ainda assim acreditam não ter direito a nenhum benefício. ⚖️ Muitas vezes, o problema não está na falta de direito, mas em informações incompletas, pedidos mal feitos ou benefícios que simplesmente nunca foram solicitados por falta de orientação." [ref=e513]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "Clipe" [ref=e514] [cursor=pointer]:
+              - /url: /arianafurtadoadv/reel/DXUh508DsvO/
+              - img [ref=e398]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e261]:
+            - link "🩺 Muitas pessoas acreditam que algumas doenças garantem o auxílio-doença automaticamente, mas o que realmente importa é a comprovação da incapacidade para o trabalho. 📄 Ter laudos, atestados e exames bem organizados facilita a análise do pedido e reduz o risco de atrasos ou negativas. Clipe" [ref=e515] [cursor=pointer]:
+              - /url: /arianafurtadoadv/reel/DXO2dxiDZqL/
+              - img "🩺 Muitas pessoas acreditam que algumas doenças garantem o auxílio-doença automaticamente, mas o que realmente importa é a comprovação da incapacidade para o trabalho. 📄 Ter laudos, atestados e exames bem organizados facilita a análise do pedido e reduz o risco de atrasos ou negativas." [ref=e516]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "📊 Muitas pessoas pedem a aposentadoria assim que acreditam ter direito, sem analisar todos os períodos de trabalho e contribuições que podem aumentar o valor do benefício. ⚖️ Uma análise previdenciária antes do pedido pode revelar tempos e cálculos que fazem diferença no resultado final, evitando perdas que podem durar por toda a aposentadoria. Carrossel" [ref=e517] [cursor=pointer]:
+              - /url: /arianafurtadoadv/p/DXJs4_oDfeb/
+              - img "📊 Muitas pessoas pedem a aposentadoria assim que acreditam ter direito, sem analisar todos os períodos de trabalho e contribuições que podem aumentar o valor do benefício. ⚖️ Uma análise previdenciária antes do pedido pode revelar tempos e cálculos que fazem diferença no resultado final, evitando perdas que podem durar por toda a aposentadoria." [ref=e518]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "⚠️ A negativa do benefício não significa, necessariamente, que o direito não existe. Muitas vezes, ela revela falhas na análise ou na forma como o pedido foi apresentado. 📄 Quem vive essa realidade sabe o quanto é frustrante precisar do benefício e não ser reconhecido logo no início. ⚖️ Com orientação e persistência, é possível corrigir erros, recorrer e lutar para que o direito seja finalmente concedido. Carrossel" [ref=e519] [cursor=pointer]:
+              - /url: /arianafurtadoadv/p/DXEjIWtDTZg/
+              - img "⚠️ A negativa do benefício não significa, necessariamente, que o direito não existe. Muitas vezes, ela revela falhas na análise ou na forma como o pedido foi apresentado. 📄 Quem vive essa realidade sabe o quanto é frustrante precisar do benefício e não ser reconhecido logo no início. ⚖️ Com orientação e persistência, é possível corrigir erros, recorrer e lutar para que o direito seja finalmente concedido." [ref=e520]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e277]:
+            - link "Colecionando momentos com meus pequenos ! Carrossel" [ref=e521] [cursor=pointer]:
+              - /url: /arianafurtadoadv/p/DXDKbAQDTFr/
+              - img "Colecionando momentos com meus pequenos !" [ref=e522]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - link "🧩 Muitos pedidos de BPC são negados não por falta de direito, mas por erros simples que poderiam ser evitados desde o início. 📄 Cadastro desatualizado, renda mal interpretada ou laudos incompletos fazem com que o **INSS** não reconheça a real situação de vulnerabilidade. 📲 Informação e organização fazem diferença para transformar um direito desconhecido em um benefício concedido. Clipe" [ref=e523] [cursor=pointer]:
+              - /url: /arianafurtadoadv/reel/DW803l7DDHx/
+              - img "🧩 Muitos pedidos de BPC são negados não por falta de direito, mas por erros simples que poderiam ser evitados desde o início. 📄 Cadastro desatualizado, renda mal interpretada ou laudos incompletos fazem com que o **INSS** não reconheça a real situação de vulnerabilidade. 📲 Informação e organização fazem diferença para transformar um direito desconhecido em um benefício concedido." [ref=e524]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "Um pouquinho da minha rotina ! #advogada #reallife Clipe" [ref=e525] [cursor=pointer]':
+              - /url: /arianafurtadoadv/reel/DW3dUfyDgKB/
+              - 'img "Um pouquinho da minha rotina ! #advogada #reallife" [ref=e526]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+        - progressbar [ref=e294]:
+          - img "Carregando..." [ref=e527]
+  - contentinfo [ref=e308]:
+    - generic [ref=e309]:
+      - generic [ref=e311]:
+        - link "Meta" [ref=e528] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e314]: Meta
+        - link "Sobre" [ref=e529] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e317]: Sobre
+        - link "Blog" [ref=e530] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e320]: Blog
+        - link "Carreiras" [ref=e531] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e323]: Carreiras
+        - link "Ajuda" [ref=e532] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e326]: Ajuda
+        - link "API" [ref=e533] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e329]: API
+        - link "Privacidade" [ref=e534] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e332]: Privacidade
+        - link "Termos" [ref=e535] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e335]: Termos
+        - link "Localizações" [ref=e536] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e338]: Localizações
+        - link "Popular" [ref=e537] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e341]: Popular
+        - link "Instagram Lite" [ref=e538] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e344]: Instagram Lite
+        - link "Meta AI" [ref=e539] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e347]: Meta AI
+        - link "Threads" [ref=e540] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e350]: Threads
+        - link "Upload de contatos e não usuários" [ref=e541] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e353]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e542] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e356]: Meta Verified
+      - generic [ref=e357]:
+        - generic [ref=e358] [cursor=pointer]:
+          - generic [ref=e359]:
+            - generic [ref=e360]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e543]
+          - combobox "Trocar idioma de exibição" [ref=e544]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e367]: © 2026 Instagram from Meta

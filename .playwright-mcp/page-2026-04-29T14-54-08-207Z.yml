@@ -1,0 +1,368 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e19]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e26] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fjeanoliveirasm%2F&source=desktop_nav
+      - link "Cadastre-se" [ref=e28] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - button "Foto do perfil de jeanoliveirasm" [disabled] [ref=e34]:
+          - link "Foto do perfil de jeanoliveirasm" [disabled] [ref=e36]:
+            - img "Foto do perfil de jeanoliveirasm" [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - heading "jeanoliveirasm" [level=2] [ref=e41]
+              - img "Verificado" [ref=e43]
+            - button "Opções" [ref=e46] [cursor=pointer]:
+              - img "Opções" [ref=e48]
+          - generic [ref=e53]: Jean Oliveira | Social Media
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "349 posts" [ref=e58] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e59]:
+                  - generic [ref=e60]: "349"
+                  - text: posts
+            - listitem [ref=e61]:
+              - link "74,7 mil seguidores" [ref=e63] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e64]:
+                  - generic "74.777" [ref=e65]: 74,7 mil
+                  - text: seguidores
+            - listitem [ref=e66]:
+              - link "668 seguindo" [ref=e68] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e69]:
+                  - generic [ref=e70]: "668"
+                  - text: seguindo
+          - generic [ref=e74]:
+            - generic [ref=e76]:
+              - text: Aqui eu te ensino a sair do amadorismo e se tornar verdadeiramente um social media ⭐️
+              - text: 📧jean@bishopcreators.com
+              - text: aprenda
+            - generic [ref=e77]:
+              - text: ...
+              - button "mais" [ref=e78] [cursor=pointer]:
+                - generic [ref=e79]: mais
+      - menu [ref=e80]:
+        - generic [ref=e82]:
+          - list [ref=e84]:
+            - listitem [ref=e85]
+            - listitem [ref=e86]
+            - listitem [ref=e87]:
+              - menuitem "Ver destaque de Meus infos ⭐️ Meus infos ⭐️" [ref=e89] [cursor=pointer]:
+                - link "Ver destaque de Meus infos ⭐️" [ref=e90]:
+                  - /url: /stories/highlights/17901559899224146/
+                  - button "Foto do perfil de Meus infos ⭐️" [disabled] [ref=e91]:
+                    - img "Foto do perfil de Meus infos ⭐️" [ref=e94]
+                - generic [ref=e97]: Meus infos ⭐️
+            - listitem [ref=e98]:
+              - menuitem "Ver destaque de Story Story" [ref=e100] [cursor=pointer]:
+                - link "Ver destaque de Story" [ref=e101]:
+                  - /url: /stories/highlights/18560416699053625/
+                  - button "Foto do perfil de Story" [disabled] [ref=e102]:
+                    - img "Foto do perfil de Story" [ref=e105]
+                - generic [ref=e108]: Story
+            - listitem [ref=e109]:
+              - menuitem "Ver destaque de Tiktok Tiktok" [ref=e111] [cursor=pointer]:
+                - link "Ver destaque de Tiktok" [ref=e112]:
+                  - /url: /stories/highlights/17982123341957943/
+                  - button "Foto do perfil de Tiktok" [disabled] [ref=e113]:
+                    - img "Foto do perfil de Tiktok" [ref=e116]
+                - generic [ref=e119]: Tiktok
+            - listitem [ref=e120]:
+              - menuitem "Ver destaque de Reels teste Reels teste" [ref=e122] [cursor=pointer]:
+                - link "Ver destaque de Reels teste" [ref=e123]:
+                  - /url: /stories/highlights/18117858070606879/
+                  - button "Foto do perfil de Reels teste" [disabled] [ref=e124]:
+                    - img "Foto do perfil de Reels teste" [ref=e127]
+                - generic [ref=e130]: Reels teste
+            - listitem [ref=e131]:
+              - menuitem "Ver destaque de Cadeira Cadeira" [ref=e133] [cursor=pointer]:
+                - link "Ver destaque de Cadeira" [ref=e134]:
+                  - /url: /stories/highlights/18061493945311805/
+                  - button "Foto do perfil de Cadeira" [disabled] [ref=e135]:
+                    - img "Foto do perfil de Cadeira" [ref=e138]
+                - generic [ref=e141]: Cadeira
+            - listitem [ref=e142]:
+              - menuitem "Ver destaque de mentoria mentoria" [ref=e144] [cursor=pointer]:
+                - link "Ver destaque de mentoria" [ref=e145]:
+                  - /url: /stories/highlights/18058630114768509/
+                  - button "Foto do perfil de mentoria" [disabled] [ref=e146]:
+                    - img "Foto do perfil de mentoria" [ref=e149]
+                - generic [ref=e152]: mentoria
+            - listitem [ref=e153]:
+              - menuitem "Ver destaque de para um social para um social" [ref=e155] [cursor=pointer]:
+                - link "Ver destaque de para um social" [ref=e156]:
+                  - /url: /stories/highlights/18144532663458828/
+                  - button "Foto do perfil de para um social" [disabled] [ref=e157]:
+                    - img "Foto do perfil de para um social" [ref=e160]
+                - generic [ref=e163]: para um social
+            - listitem [ref=e164]:
+              - menuitem "Ver destaque de conteúdo conteúdo" [ref=e166] [cursor=pointer]:
+                - link "Ver destaque de conteúdo" [ref=e167]:
+                  - /url: /stories/highlights/18109730602493736/
+                  - button "Foto do perfil de conteúdo" [disabled] [ref=e168]:
+                    - img "Foto do perfil de conteúdo" [ref=e171]
+                - generic [ref=e174]: conteúdo
+            - listitem [ref=e175]:
+              - menuitem "Ver destaque de Métrica Métrica" [ref=e177] [cursor=pointer]:
+                - link "Ver destaque de Métrica" [ref=e178]:
+                  - /url: /stories/highlights/18535625377017312/
+                  - button "Foto do perfil de Métrica" [disabled] [ref=e179]:
+                    - img "Foto do perfil de Métrica" [ref=e182]
+                - generic [ref=e185]: Métrica
+            - listitem [ref=e186]:
+              - menuitem "Ver destaque de estrutura estrutura" [ref=e188] [cursor=pointer]:
+                - link "Ver destaque de estrutura" [ref=e189]:
+                  - /url: /stories/highlights/17868181890378861/
+                  - button "Foto do perfil de estrutura" [disabled] [ref=e190]:
+                    - img "Foto do perfil de estrutura" [ref=e193]
+                - generic [ref=e196]: estrutura
+            - listitem [ref=e197]:
+              - menuitem "Ver destaque de autenticidade autenticidade" [ref=e199] [cursor=pointer]:
+                - link "Ver destaque de autenticidade" [ref=e200]:
+                  - /url: /stories/highlights/17890775631161349/
+                  - button "Foto do perfil de autenticidade" [disabled] [ref=e201]:
+                    - img "Foto do perfil de autenticidade" [ref=e204]
+                - generic [ref=e207]: autenticidade
+            - listitem [ref=e208]:
+              - menuitem "Ver destaque de delegar delegar" [ref=e210] [cursor=pointer]:
+                - link "Ver destaque de delegar" [ref=e211]:
+                  - /url: /stories/highlights/18343761112095944/
+                  - button "Foto do perfil de delegar" [disabled] [ref=e212]:
+                    - img "Foto do perfil de delegar" [ref=e215]
+                - generic [ref=e218]: delegar
+            - listitem [ref=e219]:
+              - menuitem "Ver destaque de posicionamento posicionamento" [ref=e221] [cursor=pointer]:
+                - link "Ver destaque de posicionamento" [ref=e222]:
+                  - /url: /stories/highlights/18076274239802579/
+                  - button "Foto do perfil de posicionamento" [disabled] [ref=e223]:
+                    - img "Foto do perfil de posicionamento" [ref=e226]
+                - generic [ref=e229]: posicionamento
+            - listitem [ref=e230]:
+              - menuitem "Ver destaque de autenticidade autenticidade" [ref=e232] [cursor=pointer]:
+                - link "Ver destaque de autenticidade" [ref=e233]:
+                  - /url: /stories/highlights/18302075755242691/
+                  - button "Foto do perfil de autenticidade" [disabled] [ref=e234]:
+                    - img "Foto do perfil de autenticidade" [ref=e237]
+                - generic [ref=e240]: autenticidade
+          - button "Avançar" [ref=e241] [cursor=pointer]
+      - generic [ref=e243]:
+        - tablist [ref=e244]:
+          - link "Posts" [ref=e246] [cursor=pointer]:
+            - /url: /jeanoliveirasm/
+            - img "Posts" [ref=e248]
+          - link "Reels" [ref=e259] [cursor=pointer]:
+            - /url: "#"
+            - img "Reels" [ref=e261]
+          - link "Marcados" [ref=e264] [cursor=pointer]:
+            - /url: "#"
+            - img "Marcados" [ref=e266]
+        - tabpanel
+      - article [ref=e270]:
+        - generic [ref=e272]:
+          - generic [ref=e273]:
+            - link "Photo by Jean Oliveira | Social Media on May 02, 2025. Ícone de post fixado" [ref=e275] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DJJ0-9KRkhg/
+              - img "Photo by Jean Oliveira | Social Media on May 02, 2025." [ref=e278]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Ícone de post fixado"
+            - link "Photo by Jean Oliveira | Social Media on June 03, 2025. Ícone de post fixado" [ref=e281] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DKdJzXORieP/
+              - img "Photo by Jean Oliveira | Social Media on June 03, 2025." [ref=e284]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Ícone de post fixado"
+            - link "Photo by Jean Oliveira | Social Media on June 18, 2025. Ícone de post fixado" [ref=e287] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DLDB4NdRiOS/
+              - img "Photo by Jean Oliveira | Social Media on June 18, 2025." [ref=e290]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Ícone de post fixado"
+          - generic [ref=e292]:
+            - link "Photo by Jean Oliveira | Social Media on April 28, 2026. May be a meme of text that says 'Guia prático para postar no reels testes'. Carrossel" [ref=e294] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DXr9tXJkXZM/
+              - img "Photo by Jean Oliveira | Social Media on April 28, 2026. May be a meme of text that says 'Guia prático para postar no reels testes'." [ref=e297]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - 'link "estratégia não é matemática exata, é teste! não adianta você buscar receita ou validação em perfil alheio porque cada comunicação é única. qual o seu nível de segurança em relação a sua estratégia, cria?👀 #socialmedia Clipe" [ref=e300] [cursor=pointer]':
+              - /url: /jeanoliveirasm/reel/DXpijOhjiVK/
+              - 'img "estratégia não é matemática exata, é teste! não adianta você buscar receita ou validação em perfil alheio porque cada comunicação é única. qual o seu nível de segurança em relação a sua estratégia, cria?👀 #socialmedia" [ref=e303]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Photo by Jean Oliveira | Social Media on April 27, 2026. May be a Twitter screenshot of one or more people and text that says 'Pare de culpar ο algoritmo pelos conteúdos ruins que você faz'. Carrossel" [ref=e306] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DXowBQakafl/
+              - img "Photo by Jean Oliveira | Social Media on April 27, 2026. May be a Twitter screenshot of one or more people and text that says 'Pare de culpar ο algoritmo pelos conteúdos ruins que você faz'." [ref=e309]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e311]:
+            - link "Photo by Jean Oliveira | Social Media on April 24, 2026. May be a Twitter screenshot of magazine, poster and text that says 'JEAN JEANOLIVEIRA OLIVEIRA SOCIALMEDIA SOCIAL MEDIA Social media nãoéfaztudo é faz tudo, nãoéf mas_que_dragaentão quedrga mas masque que drga ga então ent fáz fazüm'social'media? um social media? JEAN OLIVEIRA SOCIAL MEDIA'. Carrossel" [ref=e313] [cursor=pointer]:
+              - /url: /jeanoliveirasm/p/DXhC8FsEVy0/
+              - img "Photo by Jean Oliveira | Social Media on April 24, 2026. May be a Twitter screenshot of magazine, poster and text that says 'JEAN JEANOLIVEIRA OLIVEIRA SOCIALMEDIA SOCIAL MEDIA Social media nãoéfaztudo é faz tudo, nãoéf mas_que_dragaentão quedrga mas masque que drga ga então ent fáz fazüm'social'media? um social media? JEAN OLIVEIRA SOCIAL MEDIA'." [ref=e316]
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+            - 'link "Desculpa aí, mas isso aqui tá uma aula de como usar os stories no seu processo de venda ⭐️ #socialmedia #conteudo #story Clipe" [ref=e319] [cursor=pointer]':
+              - /url: /jeanoliveirasm/reel/DXb1iwNker7/
+              - 'img "Desculpa aí, mas isso aqui tá uma aula de como usar os stories no seu processo de venda ⭐️ #socialmedia #conteudo #story" [ref=e322]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "ensaio pro social media mais divo desse brasiiiiiil ⭐️✨ e aí, gostaram do resultado? 😍 #ensaiofotografico #ensaiosocialmedia #fotografia #ensaiocorporativo #ensaioprofissional Clipe" [ref=e325] [cursor=pointer]':
+              - /url: /jeanoliveirasm/reel/DXP0Da8BJSj/
+              - 'img "ensaio pro social media mais divo desse brasiiiiiil ⭐️✨ e aí, gostaram do resultado? 😍 #ensaiofotografico #ensaiosocialmedia #fotografia #ensaiocorporativo #ensaioprofissional" [ref=e328]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e330]:
+            - 'link "Será que já caiu? 👀 Com a conta negócio @mercadopagobr cai na hora. Abra a sua conta mercado pago com o link da Bio 💙 *publi #socialmedia Clipe" [ref=e332] [cursor=pointer]':
+              - /url: /jeanoliveirasm/reel/DXNOhLVEZCH/
+              - 'img "Será que já caiu? 👀 Com a conta negócio @mercadopagobr cai na hora. Abra a sua conta mercado pago com o link da Bio 💙 *publi #socialmedia" [ref=e335]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "choramingar não resolve nada, tá? Você precisa estruturar esse fluxo de processo e mudar essa precificação ⭐️ #socialmedia #conteudo Clipe" [ref=e338] [cursor=pointer]':
+              - /url: /jeanoliveirasm/reel/DXMb8CfkXpy/
+              - 'img "choramingar não resolve nada, tá? Você precisa estruturar esse fluxo de processo e mudar essa precificação ⭐️ #socialmedia #conteudo" [ref=e341]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - 'link "Sei lá, mas que tal voltar a pensar? #ia #socialmedia Carrossel" [ref=e344] [cursor=pointer]':
+              - /url: /jeanoliveirasm/p/DXKqqbRkbLT/
+              - 'img "Sei lá, mas que tal voltar a pensar? #ia #socialmedia" [ref=e347]'
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+        - progressbar [ref=e350]:
+          - img "Carregando..." [ref=e351]
+  - contentinfo [ref=e364]:
+    - generic [ref=e365]:
+      - generic [ref=e367]:
+        - link "Meta" [ref=e369] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e370]: Meta
+        - link "Sobre" [ref=e372] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e373]: Sobre
+        - link "Blog" [ref=e375] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e376]: Blog
+        - link "Carreiras" [ref=e378] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e379]: Carreiras
+        - link "Ajuda" [ref=e381] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e382]: Ajuda
+        - link "API" [ref=e384] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e385]: API
+        - link "Privacidade" [ref=e387] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e388]: Privacidade
+        - link "Termos" [ref=e390] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e391]: Termos
+        - link "Localizações" [ref=e393] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e394]: Localizações
+        - link "Popular" [ref=e396] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e397]: Popular
+        - link "Instagram Lite" [ref=e399] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e400]: Instagram Lite
+        - link "Meta AI" [ref=e402] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e403]: Meta AI
+        - link "Threads" [ref=e405] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e406]: Threads
+        - link "Upload de contatos e não usuários" [ref=e408] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e409]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e411] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e412]: Meta Verified
+      - generic [ref=e413]:
+        - generic [ref=e414] [cursor=pointer]:
+          - generic [ref=e415]:
+            - generic [ref=e416]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e419]
+          - combobox "Trocar idioma de exibição" [ref=e421]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e423]: © 2026 Instagram from Meta
