@@ -12,15 +12,22 @@ output: |
 
 Produz o copy completo de todos os carrosséis do mês para o Instagram, com base nas pautas do calendário aprovado. Cada carrossel entrega o texto de todos os slides, caption complementar e hashtags.
 
+> Aplica os **Princípios Globais de Qualidade** definidos em `pipeline/data/principles-global.md`. As regras abaixo são específicas do formato carrossel e complementam esses princípios sem substituí-los.
+
 ## Process
 
 1. **Identificar as pautas de carrossel** — extrair do calendário todas as pautas marcadas como [CARROSSEL]. Listar quantos serão criados.
-2. **Para cada carrossel, ler a pauta completa** — hook, ângulo emocional, CTA, notas e estrutura sugerida pelo planejador.
-3. **Escrever o Slide 1 (capa/hook)** — afirmação provocativa ou pergunta que funciona standalone. Máx 15 palavras. Sem explicação, sem contexto.
-4. **Escrever Slides 2-6 (desenvolvimento)** — uma ideia por slide, máx 15 palavras. Progressão lógica: cada slide avança o argumento, nenhum repete o anterior.
-5. **Escrever Slide 7 (dado/prova)** — estatística, caso real ou contraste antes/depois que valida o argumento principal.
-6. **Escrever Slide 8 (CTA)** — pergunta retórica + ação específica conforme pauta. Nunca "compre agora".
-7. **Escrever a caption** — abertura com hook diferente do Slide 1 (mesmo ângulo, entrada diferente), desenvolvimento complementar (não repetição dos slides), CTA distinto do Slide 8.
+2. **Identificar o modo de cada carrossel** — ler o modo definido por Eduardo nas notas da pauta:
+   - **Suspense (2-3 slides):** gancho + revelação + CTA. Estrutura mínima com máximo impacto.
+   - **Padrão (4-6 slides):** progressão com desenvolvimento. Mais usado para listas, processos e educativo.
+   - **Necessário (até 8 slides):** quando o conteúdo exige mais etapas sem poder comprimir sem perder clareza.
+3. **Para cada carrossel, ler a pauta completa** — hook, ângulo emocional, CTA, modo e orientação de retenção indicados por Eduardo.
+4. **Escrever o Slide 1 (capa/hook)** — afirmação provocativa ou pergunta que funciona standalone. Máx 15 palavras. Sem explicação, sem contexto.
+5. **Escrever os slides de desenvolvimento** — uma ideia por slide, máx 15 palavras. Aplicar a orientação de retenção da pauta: cada slide deve avançar a narrativa e deixar uma pequena lacuna ou tensão que puxa para o próximo. Nenhum slide repete o anterior. **A estrutura não pode ser percebida pelo leitor:** labels numerados ("Mudança 1", "Grupo 2") não devem ser o único fio condutor da narrativa — a progressão deve ser sentida como descoberta, não organização visível. Listas são ferramenta de compressão quando houver ganho narrativo claro (2-4 elementos por slide), não formato padrão.
+6. **Posicionar o slide de prova** — estatística, caso real ou contraste antes/depois que valida o argumento. Posição livre: colocar onde tiver maior impacto narrativo, não necessariamente como penúltimo slide.
+7. **Escrever o slide de CTA** — pergunta retórica + ação específica conforme pauta. Nunca "compre agora".
+8. **Escrever a caption** — abertura com hook diferente do Slide 1 (mesmo ângulo, entrada diferente), desenvolvimento complementar (não repetição dos slides), CTA distinto do slide de CTA.
+9. **Verificar regras de escrita** — sem hífens (-) ou travessões (—) nos textos gerados.
 
 ## Output Format
 
@@ -114,15 +121,20 @@ esses 5 erros aparecem em 8 de cada 10 casos que eu vejo aqui. você se identifi
 
 ## Quality Criteria
 
+- [ ] Modo identificado e respeitado: suspense (2-3), padrão (4-6), necessário (até 8)
 - [ ] Slide 1: hook com máx 15 palavras, sem explicação ou contexto
-- [ ] Slides 2-6: máx 15 palavras cada, uma ideia por slide, progressão lógica
-- [ ] Slide 7: dado, estatística ou contraste presente
-- [ ] Slide 8: pergunta + ação específica
-- [ ] Total de slides: entre 6 e 10
-- [ ] Caption: não repete os slides, hook de abertura diferente
+- [ ] Slides de desenvolvimento: máx 15 palavras cada, uma ideia por slide, progressão com micro-tensões
+- [ ] Slide de prova: dado, estatística ou contraste presente, na posição de maior impacto
+- [ ] Slide de CTA: pergunta + ação específica
+- [ ] Progressão narrativa: slides avançam a narrativa, sem repetição, com lacunas de retenção
+- [ ] Caption: não repete os slides, hook de abertura diferente, CTA distinto
+- [ ] Sem hífens (-) ou travessões (—) nos textos gerados
+- [ ] Estrutura não perceptível: labels numerados não são o único fio condutor da narrativa; a progressão é sentida, não anunciada
 
 ## Veto Conditions
 
 Rejeitar e refazer se:
 1. Slide 1 tem mais de 15 palavras ou inclui explicação — capa que explica antes de fisgar não converte
 2. Caption resume os slides em vez de complementar — quem leu os slides já sabe o conteúdo
+3. Slides sem progressão narrativa entre si — conteúdo formato aula sem condução não retém
+4. Slides cujo único fio condutor é um label numerado ("Mudança 1", "Grupo 2") sem narrativa subjacente — estrutura visível elimina a experiência de descoberta

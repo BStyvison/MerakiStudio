@@ -15,6 +15,7 @@ Pedro Pesquisa investiga tendências atuais, notícias relevantes e tópicos eve
 - `squads/producao-mensal-clientes/output/briefing-cliente.md` — nicho, persona, objetivos e restrições do cliente
 - `squads/producao-mensal-clientes/pipeline/data/research-brief.md` — framework de pesquisa e vocabulário de referência por nicho
 - `clients/{slug}/references.md` — referências cadastradas do cliente (se existir) — usar para cruzar tendências com padrões dos perfis de referência e identificar gaps ou oportunidades
+- `clients/{slug}/_memory/client-memories.md` — aprendizados de runs anteriores (se existir) — observar restrições descobertas em produção e preferências do cliente antes de definir o vocabulário do nicho
 
 ## Instructions
 

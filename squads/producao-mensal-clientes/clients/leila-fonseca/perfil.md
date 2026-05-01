@@ -263,4 +263,4 @@ Dra. Leila Fonseca Silva é advogada com 13+ anos de experiência, sediada em Br
 
 | Mês/Ano | Tema do Mês | Peças | Veredicto Renata |
 |---------|-------------|-------|-----------------|
-| — | — | — | — |
+| 2026-05 | INSS, aposentadoria e BPC em 2026 | 9 pautas / 11 criativos | 7.8/10 — CONDICIONAL (7 aprovadas, 4 condicionais) |

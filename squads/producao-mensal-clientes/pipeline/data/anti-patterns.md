@@ -73,6 +73,11 @@ Erros mais comuns que eliminam engajamento. Ausentes em 100% dos posts de alto d
 **Por que destrói:** Metade dos usuários do Instagram assiste Reels sem som. Sem texto na tela, metade da audiência perde o conteúdo.
 **Substituir por:** Indicar [TEXTO NA TELA] para cada ponto principal do roteiro.
 
+### 13. Conteúdo Formato Aula sem Condução Narrativa
+**O erro:** Conteúdo excessivamente explicativo e linear — entrega informação ponto a ponto sem criar tensão, surpresa ou desejo de continuar. Cada slide ou cena é completo em si mesmo, sem lacuna que puxe para o próximo.
+**Por que destrói:** Informação pura sem narrativa tem zero retenção. O usuário lê (ou assiste) por obrigação, não por vontade. Nunca salva, nunca compartilha. O algoritmo interpreta baixo tempo de visualização como sinal de baixa qualidade.
+**Substituir por:** Progressão com micro-tensões. Cada ponto deve criar uma pequena lacuna ou quebra de expectativa que leva ao próximo. O conteúdo conduz, não apenas informa.
+
 ### 12. Stories sem Sticker Interativo
 **O erro:** Sequência de stories só com texto e imagem, sem enquete, quiz ou caixa de perguntas.
 **Por que destrói:** Stories são o único formato do Instagram com alta taxa de resposta direta. Sem sticker interativo, perde o maior diferencial do formato.

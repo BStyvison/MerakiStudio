@@ -18,6 +18,8 @@ Eduardo Estratégia transforma o briefing e a pesquisa de tendências em um cale
 - `squads/producao-mensal-clientes/pipeline/data/tone-of-voice.md` — 6 tons disponíveis para recomendar
 - `squads/producao-mensal-clientes/_memory/memories.md` — aprendizados de runs anteriores
 - `clients/{slug}/references.md` — referências cadastradas do cliente (se existir) — usar para informar o ângulo das pautas e incluir insights relevantes nas notas para os criadores
+- `clients/{slug}/_memory/client-memories.md` — aprendizados de runs anteriores (se existir) — aplicar preferências e evitar padrões rejeitados antes de criar qualquer pauta
+- `clients/{slug}/_memory/runs/` — ler o run-log do mês anterior (se existir) — considerar tema anterior para garantir variedade e continuidade
 
 ## Instructions
 

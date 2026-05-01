@@ -1,5 +1,7 @@
 # Domain Framework — Produção de Conteúdo para Instagram
 
+> **Princípios de Qualidade:** os princípios universais que orientam todos os formatos estão em `pipeline/data/principles-global.md`. Este arquivo define a arquitetura de pipeline e as metodologias específicas de cada fase.
+
 ## Framework Operacional Central
 
 ### Fase 1: Briefing e Contexto do Cliente
@@ -17,11 +19,12 @@
 5. Entregar output estruturado para o planejador
 
 ### Fase 3: Definição de Pautas
-1. Selecionar 1 tópico principal da pesquisa
+1. Selecionar 1-2 tópicos prioritários da pesquisa
 2. Definir tema do run com ângulo único e específico
-3. Criar 4 pautas — uma por formato (feed, carrossel, stories, vídeo)
+3. Criar todas as pautas nas quantidades definidas pelo usuário no briefing
 4. Para cada pauta: hook, ângulo emocional, CTA, notas para o criador
-5. Verificar: 4 formatos se complementam sem repetir o mesmo CTA
+5. Para pautas de carrossel: incluir obrigatoriamente o modo (suspense/padrão/necessário) e a orientação de retenção
+6. Verificar: formatos se complementam, CTAs variados ao longo do mês
 
 ### Fase 4: Produção em Paralelo
 Os 4 criadores executam simultaneamente (subagents):
@@ -45,31 +48,26 @@ Ativa apenas quando cliente usa design:
 
 ---
 
-## Princípios do Framework
+## Metodologia de Vídeo — Modelo ARTE
 
-### Opinião + Ensinamento como Pilares
-Todo conteúdo deve ter um desses dois elementos:
-- **Opinião**: ponto de vista claro, polarizador ou provocador
-- **Ensinamento**: instrução prática, específica e acionável
+Aplicado exclusivamente a Reels. Obrigatório para Victor Video. Para carrosséis e feeds, aplicar os princípios de retenção e progressão conforme orientação de Eduardo nas pautas, sem obrigatoriedade estrutural rígida.
 
-Conteúdo neutro (sem opinião nem ensinamento) tem engajamento zero em todos os nichos.
+| Elemento | Descrição | Onde no roteiro |
+|----------|-----------|-----------------|
+| **A**tenção | Tensão, contradição ou provocação | Hook (0-2s) |
+| **R**apidez | Entrada direta, sem apresentação ou contexto | Primeiras 3s — nenhuma introdução |
+| **R**etenção | Lacunas criadas ao longo do desenvolvimento | Pontos intermediários |
+| **T**ransformação | Promessa do hook entregue claramente | Último ponto de desenvolvimento |
+| **E**ngajamento | CTA com convite à interação e palavra-chave | Últimos 5s |
 
-### Hook Antes de Contexto
-O leitor decide em 1-2 segundos se vai continuar. O hook vem PRIMEIRO — sem introdução, sem contexto, sem "hoje vou falar sobre X". A afirmação principal abre o conteúdo.
+---
 
-### CTA como Conversa, Não como Venda
-CTAs eficazes são convites à conversa, não chamadas à compra:
-- ✅ "Qual é a sua situação? Me conta nos comentários."
-- ✅ "Escreve PALAVRA aqui para [benefício]."
-- ❌ "Clique no link da bio para comprar."
-- ❌ "Agende sua consulta agora."
+## Modos de Carrossel
 
-### Especificidade Sobre Generalidade
-"Você come 30% mais no jantar quando pula o café" converte mais que "pular o café faz mal". Números, casos e situações específicas sempre superam afirmações genéricas.
+| Modo | Slides | Quando usar |
+|------|--------|-------------|
+| Suspense | 2-3 | Pergunta e resposta, revelação única, gancho + payoff |
+| Padrão | 4-6 | Listas, processos, comparações, educativo com progressão |
+| Necessário | até 8 | Quando o conteúdo exige mais etapas sem poder comprimir |
 
-### Formatação para Mobile
-Todo conteúdo é consumido no celular:
-- Parágrafos: máx 2-3 linhas
-- Slides de carrossel: máx 15 palavras
-- Stories: máx 3 linhas por frame
-- Reel: 3-5 segundos por ponto de desenvolvimento
+O modo deve ser definido por Eduardo na pauta. Carlos não decide o modo sozinho.

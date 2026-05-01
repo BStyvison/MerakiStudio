@@ -12,6 +12,8 @@ output: |
 
 Produz roteiros completos de todas as sequências de stories do mês, com base nas pautas do calendário aprovado. Cada sequência entrega frame a frame com texto, sticker interativo e instrução visual.
 
+> Aplica os **Princípios Globais de Qualidade** definidos em `pipeline/data/principles-global.md`. As regras abaixo são específicas do formato stories e complementam esses princípios sem substituí-los.
+
 ## Process
 
 1. **Identificar as pautas de stories** — extrair do calendário todas as pautas marcadas como [STORIES]. Listar quantas sequências serão criadas.

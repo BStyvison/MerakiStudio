@@ -153,6 +153,17 @@ status: active
 
 ---
 
+## 10.5. Feedback Loop
+
+> Estrutura de memória e aprendizado por cliente — isolada por slug, sem contaminação entre clientes.
+
+- **Memória persistente:** `clients/[slug]/_memory/client-memories.md` ← carregado por Steps 2, 3 e 13
+- **Run logs:** `clients/[slug]/_memory/runs/YYYY-MM-run-log.md` ← gerado automaticamente pelo Step 14
+- **Correções:** `clients/[slug]/_memory/runs/YYYY-MM-corrections.md` ← preenchido pelo usuário após entrega
+- **Templates:** `clients/_template-run-log.md` e `clients/_template-corrections.md`
+
+---
+
 ## 11. Ativos de Marca
 
 > Este bloco é uma referência de existência — os detalhes completos estão em `clients/[slug]/assets/brand-kit.md`, carregado apenas por Diana Design (Step 11).

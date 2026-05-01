@@ -28,6 +28,7 @@ Renata Revisão faz a auditoria completa de todos os conteúdos do mês — aval
 - `squads/producao-mensal-clientes/pipeline/data/quality-criteria.md` — rubrica de avaliação 1-10
 - `squads/producao-mensal-clientes/pipeline/data/anti-patterns.md` — padrões a identificar
 - `squads/producao-mensal-clientes/pipeline/data/tone-of-voice.md` — referência de tom
+- `clients/{slug}/_memory/client-memories.md` — aprendizados de runs anteriores (se existir) — padrões rejeitados por este cliente são veto automático, independente do score geral
 
 ## Instructions
 

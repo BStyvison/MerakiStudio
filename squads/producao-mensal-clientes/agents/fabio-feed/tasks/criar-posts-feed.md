@@ -12,11 +12,13 @@ output: |
 
 Produz o copy completo de todos os posts estáticos do mês para o feed do Instagram, com base nas pautas do calendário aprovado. Cada post entrega texto da imagem, caption e hashtags prontos para design ou publicação direta.
 
+> Aplica os **Princípios Globais de Qualidade** definidos em `pipeline/data/principles-global.md`. As regras abaixo são específicas do formato feed e complementam esses princípios sem substituí-los.
+
 ## Process
 
 1. **Identificar as pautas de feed** — extrair do calendário todas as pautas marcadas como [FEED]. Listar quantos posts serão criados antes de começar.
 2. **Para cada post, ler a pauta completa** — hook, ângulo emocional, CTA e notas do planejador. Absorver o contexto estratégico antes de escrever.
-3. **Escrever o texto da imagem** — máx 20 palavras, impacto imediato sem contexto. Usar o hook da pauta como base. Testar: funciona standalone sem caption?
+3. **Escrever o texto da imagem** — máx 20 palavras, provoca ou intriga sem contexto. Usar o hook da pauta como base. Testar: funciona standalone sem caption? Sem hífens (-) ou travessões (—).
 4. **Escrever a caption** — abertura com hook (diferente do texto da imagem mas mesmo ângulo), desenvolvimento em 2-3 parágrafos curtos (máx 3 linhas cada), CTA específico no final conforme pauta.
 5. **Selecionar hashtags** — 3-5 hashtags específicas do nicho. Verificar: nenhuma genérica (#vida, #saude, #dicas). Cada hashtag precisa ser relevante para a persona exata.
 6. **Verificar tom de voz** — lowercase predominante? sem jargão corporativo? primeira pessoa? CTA distinto dos outros posts do mês?
@@ -92,7 +94,7 @@ me conta nos comentários: qual foi a última estratégia que você tentou e des
 
 ## Quality Criteria
 
-- [ ] Texto da imagem: máx 20 palavras, funciona sem contexto
+- [ ] Texto da imagem: máx 20 palavras, provoca ou intriga sem contexto
 - [ ] Caption: 80-180 palavras, hook de abertura, CTA no final
 - [ ] Hashtags: 3-5, específicas do nicho, nenhuma genérica
 - [ ] Tom: lowercase predominante, primeira pessoa, sem jargão corporativo

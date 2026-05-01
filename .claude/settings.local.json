@@ -10,7 +10,8 @@
       "PowerShell(New-Item -ItemType Directory -Path \"squads\\\\producao-mensal-clientes\\\\_build\" -Force)",
       "WebFetch(domain:leilafonsecaadvogadasasso.lojavirtualnuvem.com.br)",
       "mcp__playwright__browser_take_screenshot",
-      "mcp__playwright__browser_evaluate"
+      "mcp__playwright__browser_evaluate",
+      "Bash(grep -E '^v[0-9]+$')"
     ]
   }
 }

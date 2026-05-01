@@ -17,7 +17,7 @@ Transforma o briefing do cliente e a pesquisa de tendências em um calendário e
 1. **Confirmar quantidades** — extrair do briefing o número exato de cada formato: feeds, carrosséis, stories, anúncios, roteiros de vídeo. Listar no topo do calendário antes de criar qualquer pauta.
 2. **Selecionar tópicos prioritários** — da pesquisa de tendências, selecionar 1-2 tópicos principais (maior relevância para a persona) e até 2 evergreen para complementar.
 3. **Definir o tema do mês** — criar um fio condutor com ângulo específico que conecte todos os posts. Não um assunto genérico ("nutrição"), mas uma perspectiva única ("por que comer bem não precisa ser complicado — para quem trabalha muito").
-4. **Criar as pautas** nas quantidades exatas por formato. Para cada pauta: tema, formato, hook (usando padrão validado), ângulo emocional, CTA (distinto dos outros posts) e notas para o criador.
+4. **Criar as pautas** nas quantidades exatas por formato. Para cada pauta: tema, formato, hook (usando padrão validado), ângulo emocional, CTA (distinto dos outros posts) e notas para o criador. **Para pautas de carrossel: incluir obrigatoriamente o modo (suspense/padrão/necessário) e a orientação de retenção** — sem esses dois campos, Carlos não pode executar.
 5. **Distribuir por semana** — organizar as pautas ao longo do mês de forma equilibrada (variedade de formatos por semana, CTA variado).
 6. **Verificar coerência** — nenhum hook duplicado; tema do mês presente em ≥60%; todos os CTAs distintos entre si.
 7. **Redigir resumo executivo** — total de peças por formato, tema do mês, principais apostas de engajamento.
@@ -77,7 +77,9 @@ Transforma o briefing do cliente e a pesquisa de tendências em um calendário e
 - Hook: "você faz tudo certo mas não emagrece? o erro pode ser um desses 5."
 - Ângulo emocional: verdades desconfortáveis (alto save rate)
 - CTA: "qual desses você se identificou? me conta nos comentários."
-- Notas: 8 slides. Slide 1: hook. Slides 2-6: 1 erro por slide (máx 15 palavras). Slide 7: dado de impacto. Slide 8: CTA.
+- Modo: Padrão (4-6 slides)
+- Orientação de retenção: cada erro revela uma consequência inesperada — o próximo slide resolve parcialmente o anterior. O conteúdo conduz, não apenas lista.
+- Notas: 1 erro por slide (máx 15 palavras). Incluir slide de prova (dado de impacto) na posição de maior impacto narrativo. Slide CTA: pergunta + ação específica.
 
 **[STORIES 01]** Engajamento + tráfego para o carrossel
 - Objetivo: enquete rápida → dado curioso → CTA para o carrossel
@@ -107,6 +109,7 @@ Transforma o briefing do cliente e a pesquisa de tendências em um calendário e
 
 - [ ] Quantidades confirmadas no topo batem exatamente com o briefing do usuário
 - [ ] Cada pauta tem: hook, ângulo emocional, CTA e notas para o criador
+- [ ] Pautas de carrossel têm modo (suspense/padrão/necessário) e orientação de retenção definidos
 - [ ] Nenhum hook duplicado no calendário inteiro
 - [ ] Tema do mês presente em pelo menos 60% das pautas
 - [ ] CTAs variados: nenhum CTA idêntico em mais de 2 posts do mês
@@ -116,3 +119,4 @@ Transforma o briefing do cliente e a pesquisa de tendências em um calendário e
 Rejeitar e refazer se:
 1. O número de pautas em qualquer formato não bate com o especificado pelo usuário — quantidade é instrução, não sugestão
 2. Alguma pauta está sem hook ou sem CTA — informação incompleta bloqueia o criador
+3. Pauta de carrossel sem modo ou sem orientação de retenção — Carlos não pode executar sem esses dados

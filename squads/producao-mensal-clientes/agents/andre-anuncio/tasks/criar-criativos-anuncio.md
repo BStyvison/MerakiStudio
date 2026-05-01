@@ -12,6 +12,8 @@ output: |
 
 Produz copies completos de criativos para campanhas de tráfego pago no Instagram e Facebook, com 3 variações A/B/C por criativo para testes de performance.
 
+> Aplica os **Princípios Globais de Qualidade** definidos em `pipeline/data/principles-global.md`. As regras abaixo são específicas do formato anúncio de tráfego pago e complementam esses princípios sem substituí-los.
+
 ## Process
 
 1. **Identificar as pautas de anúncio** — extrair do calendário todas as pautas marcadas como [ANÚNCIO]. Identificar o objetivo de cada um (conversão, captura de lead, tráfego para perfil/site).
