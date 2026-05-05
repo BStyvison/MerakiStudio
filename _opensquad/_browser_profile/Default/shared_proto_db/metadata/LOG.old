@@ -1,2 +1,3 @@
-2026/04/29-11:48:34.436 71e4 Creating DB c:\Users\styvi\Documents\Meraki\Cursor\MerakiStudio\_opensquad\_browser_profile\Default\shared_proto_db\metadata since it was missing.
-2026/04/29-11:48:34.439 71e4 Reusing MANIFEST c:\Users\styvi\Documents\Meraki\Cursor\MerakiStudio\_opensquad\_browser_profile\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/04/29-20:53:51.731 6e10 Reusing MANIFEST c:\Users\styvi\Documents\Meraki\Cursor\MerakiStudio\_opensquad\_browser_profile\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/04/29-20:53:51.731 6e10 Recovering log #3
+2026/04/29-20:53:51.732 6e10 Reusing old log c:\Users\styvi\Documents\Meraki\Cursor\MerakiStudio\_opensquad\_browser_profile\Default\shared_proto_db\metadata/000003.log 

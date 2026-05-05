@@ -1,0 +1,295 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - link "Instagram" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - img "Instagram" [ref=e19]
+    - generic [ref=e24]:
+      - link "Entrar" [ref=e26] [cursor=pointer]:
+        - /url: /accounts/login/?next=%2Fp%2FDSFb9CCkcjn%2F%3Fimg_index%3D1&source=desktop_nav
+      - link "Cadastre-se" [ref=e28] [cursor=pointer]:
+        - /url: /accounts/emailsignup/
+  - main [ref=e29]:
+    - dialog [ref=e34]:
+      - generic [ref=e35]:
+        - button "Fechar" [ref=e37] [cursor=pointer]:
+          - img "Fechar" [ref=e39]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - link "Foto do perfil de robertoterajimaadv" [ref=e46] [cursor=pointer]:
+              - img "Foto do perfil de robertoterajimaadv" [ref=e47]
+            - generic [ref=e49]:
+              - generic [ref=e50]: Não perca nenhum post de robertoterajimaadv
+              - generic [ref=e52]: Cadastre-se no Instagram para ficar por dentro das novidades.
+              - generic [ref=e54]:
+                - text: Ao continuar, você concorda com os
+                - link "Termos de Uso" [ref=e55] [cursor=pointer]:
+                  - /url: https://help.instagram.com/581066165581870/?locale=pt_BR
+                - text: e a
+                - link "Política de Privacidade" [ref=e56] [cursor=pointer]:
+                  - /url: https://privacycenter.instagram.com/policy/
+                - text: do Instagram.
+          - generic [ref=e57]:
+            - link "Cadastre-se" [ref=e60] [cursor=pointer]:
+              - /url: /accounts/emailsignup/
+            - link "Entrar" [ref=e63] [cursor=pointer]:
+              - /url: /accounts/login/?source=desktop_dynamic_landing_dialog
+    - generic [ref=e64]:
+      - generic [ref=e66]:
+        - generic [ref=e78]:
+          - list [ref=e80]:
+            - listitem [ref=e81]
+            - listitem [ref=e82]:
+              - img [ref=e89]
+            - listitem [ref=e91]:
+              - img [ref=e98]
+          - button "Avançar" [ref=e100] [cursor=pointer]
+        - generic [ref=e103]:
+          - generic [ref=e105]:
+            - button "Foto do perfil de robertoterajimaadv" [disabled] [ref=e107]:
+              - link "Foto do perfil de robertoterajimaadv" [disabled] [ref=e109] [cursor=pointer]:
+                - img "Foto do perfil de robertoterajimaadv" [ref=e110]
+            - generic [ref=e113]:
+              - link "robertoterajimaadv" [ref=e117] [cursor=pointer]:
+                - /url: /robertoterajimaadv/
+                - generic [ref=e120]: robertoterajimaadv
+              - generic [ref=e121]:
+                - generic [ref=e123]: •
+                - button "Seguir" [ref=e124] [cursor=pointer]
+            - button "Mais opções" [ref=e127] [cursor=pointer]:
+              - img "Mais opções" [ref=e130]
+          - separator [ref=e134]
+          - generic [ref=e136]:
+            - generic [ref=e138]:
+              - link "Foto do perfil de robertoterajimaadv" [ref=e140] [cursor=pointer]:
+                - /url: /robertoterajimaadv/
+                - img "Foto do perfil de robertoterajimaadv" [ref=e141]
+              - generic [ref=e145]:
+                - generic [ref=e146]:
+                  - link "robertoterajimaadv" [ref=e147] [cursor=pointer]:
+                    - /url: /robertoterajimaadv/
+                    - generic [ref=e150]: robertoterajimaadv
+                  - time [ref=e152]: 20 sem
+                - generic [ref=e153]:
+                  - text: "Os golpes envolvendo falsos “advogados” estão aumentando 📈 — e muitas pessoas estão caindo sem perceber: entregam dados, pagam taxas e, quando descobrem, já é tarde demais."
+                  - text: "A verdade é direta:"
+                  - text: ⚠️ O escritório só conversa com os clientes pelos dois números oficiais. Eles nunca mudam.
+                  - text: ⚖️ Nunca será necessário pagamento antecipado de taxas para liberar valores de processos.
+                  - text: Preparei este carrossel justamente para reforçar sua segurança e evitar que você caia em golpes usando o nome do escritório.
+                  - text: "Sinais clássicos do golpe:"
+                  - text: • “Seu benefício caiu, precisa pagar para liberar.” 💸
+                  - text: • “Clique neste link e preencha alguns dados necessários.” 🔐
+                  - text: • “Resolva agora, senão perde o direito.” ⏳
+                  - text: "A regra de ouro:"
+                  - text: 👉 Se houver pressa, link suspeito ou cobrança antecipada, desconfie na hora.
+                  - text: Recebeu algo estranho? Acha que pode ter caído em golpe?
+                  - text: Estou à disposição para te orientar de forma segura. Informação protege seu benefício — e orientação jurídica evita prejuízos reais 🛡️.
+                  - text: Fique atento. Proteja seus dados. E fale sempre com o seu advogado de confiança.
+                  - link "#terajimaadvocacia" [ref=e154] [cursor=pointer]:
+                    - /url: /explore/tags/terajimaadvocacia/
+                  - link "#direitoprevidenciario" [ref=e155] [cursor=pointer]:
+                    - /url: /explore/tags/direitoprevidenciario/
+                  - link "#advocaciahumanizada" [ref=e156] [cursor=pointer]:
+                    - /url: /explore/tags/advocaciahumanizada/
+                  - link "#direitoparatodos" [ref=e157] [cursor=pointer]:
+                    - /url: /explore/tags/direitoparatodos/
+                  - link "#segurancajuridica" [ref=e158] [cursor=pointer]:
+                    - /url: /explore/tags/segurancajuridica/
+                  - link "#previdenciaria" [ref=e159] [cursor=pointer]:
+                    - /url: /explore/tags/previdenciaria/
+                  - link "#inss" [ref=e160] [cursor=pointer]:
+                    - /url: /explore/tags/inss/
+                  - link "#beneficiosinss" [ref=e161] [cursor=pointer]:
+                    - /url: /explore/tags/beneficiosinss/
+                  - link "#seusdireitos" [ref=e162] [cursor=pointer]:
+                    - /url: /explore/tags/seusdireitos/
+            - button "Carregar mais comentários" [ref=e164] [cursor=pointer]:
+              - img "Carregar mais comentários" [ref=e166]
+            - generic [ref=e170]:
+              - heading "Ainda não há nenhum comentário." [level=2] [ref=e172]
+              - generic [ref=e174]: Inicie a conversa.
+          - generic [ref=e175]:
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - button "Curtir" [ref=e180] [cursor=pointer]:
+                  - img "Curtir" [ref=e183]
+                - button "14" [ref=e185] [cursor=pointer]
+                - button "Comentar" [ref=e187] [cursor=pointer]:
+                  - img "Comentar" [ref=e189]
+                - button "Compartilhar" [ref=e191] [cursor=pointer]:
+                  - img "Compartilhar" [ref=e192]
+              - button "Salvar" [ref=e196] [cursor=pointer]:
+                - img "Salvar" [ref=e198]
+            - link "10 de dezembro de 2025" [ref=e202] [cursor=pointer]:
+              - /url: /robertoterajimaadv/p/DSFb9CCkcjn/
+              - time [ref=e204]: 10 de dezembro de 2025
+          - generic [ref=e209]:
+            - link "Entrar" [ref=e210] [cursor=pointer]:
+              - /url: /accounts/login/?next=%2Fp%2FDSFb9CCkcjn%2F&source=post_comment_input
+            - text: para curtir ou comentar.
+      - separator [ref=e212]
+      - generic [ref=e213]:
+        - generic [ref=e215]:
+          - text: Mais posts de
+          - link "robertoterajimaadv" [ref=e216] [cursor=pointer]:
+            - /url: /robertoterajimaadv/
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - link "Clipe" [ref=e222] [cursor=pointer]:
+              - /url: /robertoterajimaadv/reel/DXxYSzrJNOp/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e227] [cursor=pointer]:
+              - /url: /robertoterajimaadv/reel/DXeVIS0kRKR/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Carrossel" [ref=e232] [cursor=pointer]:
+              - /url: /robertoterajimaadv/p/DXZfuXbERqv/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+          - generic [ref=e236]:
+            - link [ref=e238] [cursor=pointer]:
+              - /url: /robertoterajimaadv/p/DXMWGl8kSlU/
+            - link "Clipe" [ref=e243] [cursor=pointer]:
+              - /url: /robertoterajimaadv/reel/DXHWik4EXJ1/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Clipe" [ref=e248] [cursor=pointer]:
+              - /url: /robertoterajimaadv/reel/DW9IDjWkVv1/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+          - generic [ref=e252]:
+            - link "Clipe" [ref=e254] [cursor=pointer]:
+              - /url: /robertoterajimaadv/reel/DW38D1REf8I/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Clipe"
+            - link "Carrossel" [ref=e259] [cursor=pointer]:
+              - /url: /robertoterajimaadv/p/DW2JptXGIj2/
+              - generic:
+                - generic:
+                  - generic:
+                    - img "Carrossel"
+        - generic [ref=e264]:
+          - link "Ver mais posts" [ref=e266] [cursor=pointer]:
+            - /url: /robertoterajimaadv/
+            - generic [ref=e267]: Ver mais posts
+          - separator [ref=e268]
+  - contentinfo [ref=e269]:
+    - generic [ref=e270]:
+      - generic [ref=e272]:
+        - link "Meta" [ref=e274] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e275]: Meta
+        - link "Sobre" [ref=e277] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e278]: Sobre
+        - link "Blog" [ref=e280] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e281]: Blog
+        - link "Carreiras" [ref=e283] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e284]: Carreiras
+        - link "Ajuda" [ref=e286] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e287]: Ajuda
+        - link "API" [ref=e289] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e290]: API
+        - link "Privacidade" [ref=e292] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e293]: Privacidade
+        - link "Termos" [ref=e295] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e296]: Termos
+        - link "Localizações" [ref=e298] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e299]: Localizações
+        - link "Popular" [ref=e301] [cursor=pointer]:
+          - /url: /popular/
+          - generic [ref=e302]: Popular
+        - link "Instagram Lite" [ref=e304] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e305]: Instagram Lite
+        - link "Meta AI" [ref=e307] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e308]: Meta AI
+        - link "Threads" [ref=e310] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e311]: Threads
+        - link "Upload de contatos e não usuários" [ref=e313] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e314]: Upload de contatos e não usuários
+        - link "Meta Verified" [ref=e316] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e317]: Meta Verified
+      - generic [ref=e318]:
+        - generic [ref=e319] [cursor=pointer]:
+          - generic [ref=e320]:
+            - generic [ref=e321]: Português (Brasil)
+            - img "Ícone de seta para baixo" [ref=e324]
+          - combobox "Trocar idioma de exibição" [ref=e326]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English"
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)" [selected]
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e328]: © 2026 Instagram from Meta

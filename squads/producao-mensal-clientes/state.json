@@ -8,7 +8,7 @@
     { "id": "fabio-feed", "name": "Fabio Feed", "icon": "🖼️", "status": "done", "desk": { "col": 3, "row": 1 } },
     { "id": "carlos-carrossel", "name": "Carlos Carrossel", "icon": "📱", "status": "done", "desk": { "col": 1, "row": 2 } },
     { "id": "sofia-stories", "name": "Sofia Stories", "icon": "📸", "status": "done", "desk": { "col": 2, "row": 2 } },
-    { "id": "andre-anuncio", "name": "André Anúncio", "icon": "📣", "status": "done", "desk": { "col": 3, "row": 2 } },
+    { "id": "andre-anuncio", "name": "André Anúncio", "icon": "📣", "status": "idle", "desk": { "col": 3, "row": 2 } },
     { "id": "victor-video", "name": "Victor Video", "icon": "🎬", "status": "done", "desk": { "col": 1, "row": 3 } },
     { "id": "diana-design", "name": "Diana Design", "icon": "🎨", "status": "idle", "desk": { "col": 2, "row": 3 } },
     { "id": "renata-revisao", "name": "Renata Revisão", "icon": "⭐", "status": "done", "desk": { "col": 3, "row": 3 } }
@@ -16,19 +16,10 @@
   "handoff": {
     "from": "aprovacao-final",
     "to": "completed",
-    "message": "Run de Maio 2026 aprovada como V5. Score 7.8/10. 7 aprovadas, 4 condicionais registradas. Run-log salvo em clients/leila-fonseca/_memory/runs/2026-05-run-log.md.",
-    "completedAt": "2026-04-30T04:16:08Z"
+    "message": "Run concluída. 8 peças aprovadas e entregues após correções pontuais da Renata.",
+    "completedAt": "2026-05-04T15:25:00Z"
   },
-  "run": {
-    "id": "2026-04-30-041608",
-    "client": "leila-fonseca",
-    "month": "2026-05",
-    "version_final": "v5",
-    "renata_score": 7.8,
-    "aprovadas": 7,
-    "condicionais": 4,
-    "rejeitadas": 0
-  },
-  "startedAt": "2026-04-30T04:16:08Z",
-  "updatedAt": "2026-04-30T04:16:08Z"
+  "startedAt": "2026-05-04T14:29:57Z",
+  "completedAt": "2026-05-04T15:25:00Z",
+  "updatedAt": "2026-05-04T15:25:00Z"
 }
